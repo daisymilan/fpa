@@ -64,7 +64,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: 'Is FPA Design Consultancy a licensed architectural firm?', answer: 'Yes. FPA Design Consultancy is led by Arch. Friendzel B. Pengi, UAP — a licensed architect registered with the Professional Regulation Commission (PRC) under Republic Act 9266 and a member of the United Architects of the Philippines.' },
         { question: 'Do you serve clients outside Baguio City?', answer: 'Yes. We serve clients across the Philippines and internationally, offering remote consultation and design services to Filipino families and businesses worldwide.' },
-        { question: 'How do I start a project with FPA Design Consultancy?', answer: 'Simply reach out via our contact page or call us directly. We begin with a free initial consultation to understand your project goals, site conditions, and budget — then recommend the right scope of services.' },
+        { question: 'How do I start a project with FPA Design Consultancy?', answer: 'Simply reach out via our contact page or call us directly. We begin with an initial consultation to understand your project goals, site conditions, and budget — then recommend the right scope of services.' },
         { question: 'Do you handle both residential and commercial projects?', answer: 'Yes. Our portfolio spans single-family residences, multi-storey homes, commercial office buildings, and interior renovation projects across the Philippines.' },
       ],
     },
@@ -241,12 +241,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: 'Send Your Message', description: 'Use the form, WhatsApp, Viber, Messenger or email, any time of day. Tell us the project type, location, size, budget range and timeline.' },
         { title: 'We Reply', description: 'We respond to every inquiry within 1–2 business days.' },
-        { title: 'Free Consultation', description: 'We talk through your goals, site conditions and budget, by video call if you are outside Baguio, and recommend the right scope of services.' },
+        { title: 'Initial Consultation', description: 'We talk through your goals, site conditions and budget, by video call if you are outside Baguio, and recommend the right scope of services.' },
         { title: 'Itemized Quotation', description: 'You receive a project-specific, itemized quotation, with no obligation. Design starts once you approve it.' },
       ],
       faq: [
         { question: 'How quickly will you reply?', answer: 'We respond to every inquiry within 1–2 business days. You can message us any time: WhatsApp, Viber, Messenger and email are open 24/7.' },
-        { question: 'Is the first consultation free?', answer: 'Yes. The initial consultation is free. Afterwards you receive a project-specific, itemized quotation, with no obligation to go ahead.' },
+        { question: 'What happens after the first consultation?', answer: 'You receive a project-specific, itemized quotation, with no obligation to go ahead.' },
         { question: 'What should I include in my first message?', answer: 'Your project type, the location, the approximate floor or lot area, your budget range and your timeline. Photos of the lot or the existing building help too.' },
         { question: 'Do you work with clients outside Baguio City or abroad?', answer: 'Yes. We work on site in Baguio City, La Union, Ifugao, Nueva Vizcaya and Ilocos Sur, and remotely with clients anywhere in the Philippines and overseas.' },
         { question: 'Can I visit your office?', answer: 'Yes, by appointment only. Message or call us first to set a day and time. Parking is available at the office.' },
@@ -283,7 +283,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: 'How much does an architect cost in the Philippines?',
-          answer: 'Architect fees in the Philippines are guided by the Standards of Professional Practice (SPP) for architects, the 2010 edition adopted under the Architecture Act (RA 9266): SPP Document 201 for pre-design services and SPP Document 202 for regular design services. Fees typically range from 8–12% of total construction cost for full design and supervision services. The exact fee depends on project type, scope, and complexity. FPA Design Consultancy offers a free initial consultation — contact us for a clear, itemised quote tailored to your project.',
+          answer: 'Architect fees in the Philippines are guided by the Standards of Professional Practice (SPP) for architects, the 2010 edition adopted under the Architecture Act (RA 9266): SPP Document 201 for pre-design services and SPP Document 202 for regular design services. Fees typically range from 8–12% of total construction cost for full design and supervision services. The exact fee depends on project type, scope, and complexity. Contact FPA Design Consultancy for a clear, itemised quote tailored to your project.',
         },
         {
           question: 'Do I need a licensed architect for a building permit in the Philippines?',
@@ -344,7 +344,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: 'Lisensyadong architectural firm ba ang FPA Design Consultancy?', answer: 'Opo. Pinamumunuan ang FPA Design Consultancy ni Arch. Friendzel B. Pengi, UAP — isang lisensyadong arkitekto na rehistrado sa Professional Regulation Commission (PRC) sa ilalim ng Republic Act 9266 at miyembro ng United Architects of the Philippines.' },
         { question: 'Naglilingkod ba kayo sa mga kliyente sa labas ng Baguio City?', answer: 'Opo. Naglilingkod kami sa mga kliyente sa buong Pilipinas at sa ibang bansa, at nag-aalok ng remote na konsultasyon at disenyo para sa mga pamilya at negosyong Pilipino saanman sa mundo.' },
-        { question: 'Paano magsimula ng proyekto sa FPA Design Consultancy?', answer: 'Makipag-ugnayan lang po sa aming contact page o tumawag nang direkta. Nagsisimula kami sa libreng unang konsultasyon para maunawaan ang mga layunin ng inyong proyekto, ang kondisyon ng lote, at ang inyong badyet — saka namin irerekomenda ang angkop na saklaw ng serbisyo.' },
+        { question: 'Paano magsimula ng proyekto sa FPA Design Consultancy?', answer: 'Makipag-ugnayan lang po sa aming contact page o tumawag nang direkta. Nagsisimula kami sa unang konsultasyon para maunawaan ang mga layunin ng inyong proyekto, ang kondisyon ng lote, at ang inyong badyet — saka namin irerekomenda ang angkop na saklaw ng serbisyo.' },
         { question: 'Tumatanggap ba kayo ng parehong residential at commercial na proyekto?', answer: 'Opo. Kasama sa aming portfolio ang mga single-family na bahay, mga bahay na may maraming palapag, mga gusaling pang-opisina, at mga proyektong interior renovation sa buong Pilipinas.' },
       ],
     },
@@ -407,7 +407,7 @@ export const t: Record<Language, Translations> = {
       tag: 'Simulan ang Inyong Proyekto',
       heading1: 'Handang Magtayo ng',
       heading2: 'Isang Bagay na Pambihira?',
-      desc: 'Kung nagpaplano kayo ng bagong tahanan, komersyal na gusali, o interior renovation — gusto naming marinig ang tungkol sa inyong proyekto. Makipag-ugnayan para sa libreng konsultasyon.',
+      desc: 'Kung nagpaplano kayo ng bagong tahanan, komersyal na gusali, o interior renovation — gusto naming marinig ang tungkol sa inyong proyekto. Makipag-ugnayan para sa konsultasyon.',
       cta1: 'Mag-iskedyul ng Konsultasyon',
       cta2: 'Tawagan Kami Ngayon',
       emailLabel: 'Email',
@@ -521,12 +521,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: 'Ipadala ang Mensahe', description: 'Gamitin ang form, WhatsApp, Viber, Messenger o email, anumang oras. Sabihin po ang uri ng proyekto, lokasyon, sukat, badyet at timeline.' },
         { title: 'Sasagot Kami', description: 'Tumutugon kami sa bawat katanungan sa loob ng 1–2 araw ng trabaho.' },
-        { title: 'Libreng Konsultasyon', description: 'Pag-uusapan natin ang inyong mga layunin, ang kondisyon ng lote at ang badyet — sa video call kung nasa labas kayo ng Baguio — at irerekomenda namin ang angkop na saklaw ng serbisyo.' },
+        { title: 'Unang Konsultasyon', description: 'Pag-uusapan natin ang inyong mga layunin, ang kondisyon ng lote at ang badyet — sa video call kung nasa labas kayo ng Baguio — at irerekomenda namin ang angkop na saklaw ng serbisyo.' },
         { title: 'Detalyadong Quotation', description: 'Makatatanggap kayo ng quotation na para sa inyong proyekto at naka-itemize, nang walang obligasyon. Sisimulan ang disenyo kapag inaprubahan na ninyo ito.' },
       ],
       faq: [
         { question: 'Gaano kabilis kayo sumasagot?', answer: 'Tumutugon kami sa bawat katanungan sa loob ng 1–2 araw ng trabaho. Puwede po kayong magmensahe anumang oras: bukas 24/7 ang WhatsApp, Viber, Messenger at email.' },
-        { question: 'Libre ba ang unang konsultasyon?', answer: 'Opo. Libre ang unang konsultasyon. Pagkatapos nito, makatatanggap kayo ng quotation na para sa inyong proyekto at naka-itemize, nang walang obligasyong ituloy.' },
+        { question: 'Ano ang kasunod ng unang konsultasyon?', answer: 'Makatatanggap kayo ng quotation na para sa inyong proyekto at naka-itemize, nang walang obligasyong ituloy.' },
         { question: 'Ano ang dapat kong isama sa unang mensahe?', answer: 'Ang uri ng proyekto, ang lokasyon, ang tantiyang sukat ng sahig o lote, ang inyong badyet at timeline. Makatutulong din ang mga larawan ng lote o ng kasalukuyang gusali.' },
         { question: 'Tumatanggap ba kayo ng kliyente sa labas ng Baguio City o sa ibang bansa?', answer: 'Opo. Nagtatrabaho kami on-site sa Baguio City, La Union, Ifugao, Nueva Vizcaya at Ilocos Sur, at remote para sa mga kliyente saanman sa Pilipinas at sa ibang bansa.' },
         { question: 'Puwede ba akong bumisita sa inyong opisina?', answer: 'Opo, sa appointment lamang. Magmensahe o tumawag muna sa amin para magtakda ng araw at oras. May paradahan sa opisina.' },
@@ -563,7 +563,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: 'Magkano ang bayad ng arkitekto sa Pilipinas?',
-          answer: 'Ang mga bayad ng arkitekto sa Pilipinas ay ginagabayan ng Standards of Professional Practice (SPP) para sa mga arkitekto, ang 2010 na edisyon sa ilalim ng Architecture Act (RA 9266): SPP Document 201 para sa pre-design services at SPP Document 202 para sa regular design services. Karaniwang nasa 8–12% ito ng kabuuang gastos sa konstruksiyon para sa kumpletong serbisyo sa disenyo at superbiyon. Ang eksaktong bayad ay nakasalalay sa uri, saklaw, at kumplikasyon ng proyekto. Nag-aalok ang FPA Design Consultancy ng libreng unang konsultasyon — makipag-ugnayan sa amin para sa personalisadong quote.',
+          answer: 'Ang mga bayad ng arkitekto sa Pilipinas ay ginagabayan ng Standards of Professional Practice (SPP) para sa mga arkitekto, ang 2010 na edisyon sa ilalim ng Architecture Act (RA 9266): SPP Document 201 para sa pre-design services at SPP Document 202 para sa regular design services. Karaniwang nasa 8–12% ito ng kabuuang gastos sa konstruksiyon para sa kumpletong serbisyo sa disenyo at superbiyon. Ang eksaktong bayad ay nakasalalay sa uri, saklaw, at kumplikasyon ng proyekto. Makipag-ugnayan sa FPA Design Consultancy para sa personalisadong quote.',
         },
         {
           question: 'Kailangan ba ng lisensyadong arkitekto para sa building permit sa Pilipinas?',
@@ -624,7 +624,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: 'FPA Design Consultancy 是持牌建筑事务所吗？', answer: '是的。FPA Design Consultancy 由 Arch. Friendzel B. Pengi, UAP 主持，他是根据第 9266 号共和国法令在菲律宾专业监管委员会（PRC）注册的持牌建筑师，也是菲律宾建筑师联合会（UAP）会员。' },
         { question: '你们为碧瑶市以外的客户提供服务吗？', answer: '是的。我们为菲律宾各地及海外客户提供服务，并为世界各地的菲律宾家庭和企业提供远程咨询与设计服务。' },
-        { question: '如何与 FPA Design Consultancy 开始一个项目？', answer: '只需通过我们的联系页面联系我们或直接致电。我们会先进行一次免费的初步咨询，了解您的项目目标、场地条件和预算，然后为您推荐合适的服务范围。' },
+        { question: '如何与 FPA Design Consultancy 开始一个项目？', answer: '只需通过我们的联系页面联系我们或直接致电。我们会先进行一次初步咨询，了解您的项目目标、场地条件和预算，然后为您推荐合适的服务范围。' },
         { question: '你们同时承接住宅和商业项目吗？', answer: '是的。我们的作品涵盖菲律宾各地的独栋住宅、多层住宅、商业办公楼以及室内翻新项目。' },
       ],
     },
@@ -681,7 +681,7 @@ export const t: Record<Language, Translations> = {
       tag: '开启您的项目',
       heading1: '准备好打造',
       heading2: '卓越之作了吗？',
-      desc: '无论您是在规划新住宅、商业建筑还是室内改造——我们都期待了解您的项目。欢迎联系我们，获取免费咨询。',
+      desc: '无论您是在规划新住宅、商业建筑还是室内改造——我们都期待了解您的项目。欢迎联系我们进行咨询。',
       cta1: '预约咨询',
       cta2: '立即致电',
       emailLabel: '电子邮件',
@@ -789,12 +789,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: '发送留言', description: '随时通过表单、WhatsApp、Viber、Messenger 或电子邮件联系我们。请告诉我们项目类型、地点、面积、预算范围和时间安排。' },
         { title: '我们回复', description: '我们会在 1–2 个工作日内回复每一条咨询。' },
-        { title: '免费咨询', description: '我们会与您讨论目标、场地条件和预算（如您不在碧瑶，可通过视频通话），并推荐合适的服务范围。' },
+        { title: '初步咨询', description: '我们会与您讨论目标、场地条件和预算（如您不在碧瑶，可通过视频通话），并推荐合适的服务范围。' },
         { title: '详细报价', description: '您将收到针对项目的分项报价，无任何义务。您确认后即开始设计。' },
       ],
       faq: [
         { question: '你们多快回复？', answer: '我们会在 1–2 个工作日内回复每一条咨询。您可以随时留言：WhatsApp、Viber、Messenger 和电子邮件全天候开放。' },
-        { question: '首次咨询免费吗？', answer: '是的。首次咨询免费。之后您将收到针对项目的分项报价，无需承担继续合作的义务。' },
+        { question: '首次咨询之后会怎样？', answer: '您将收到针对项目的分项报价，无需承担继续合作的义务。' },
         { question: '第一次留言应包含哪些内容？', answer: '项目类型、地点、大致建筑面积或地块面积、预算范围和时间安排。地块或现有建筑的照片也很有帮助。' },
         { question: '你们为碧瑶市以外或海外的客户服务吗？', answer: '是的。我们在碧瑶市、拉乌尼翁、伊富高、新比斯开和南伊罗戈提供现场服务，并为菲律宾各地及海外客户提供远程服务。' },
         { question: '我可以去你们的办公室吗？', answer: '可以，但需提前预约。请先发消息或致电约定日期和时间。办公室设有停车位。' },
@@ -831,7 +831,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: '在菲律宾聘请建筑师需要多少费用？',
-          answer: '菲律宾建筑师费用以建筑师《专业执业标准》（SPP，2010 年版，依据第 9266 号共和国法令《建筑法》采用）为指导：SPP 第 201 号文件涵盖设计前期服务，SPP 第 202 号文件涵盖常规设计服务。全套设计及监理服务通常为总建设造价的 8–12%。实际费用取决于项目类型、服务范围及复杂程度。FPA Design Consultancy 提供免费初步咨询，欢迎联系我们获取个性化报价。',
+          answer: '菲律宾建筑师费用以建筑师《专业执业标准》（SPP，2010 年版，依据第 9266 号共和国法令《建筑法》采用）为指导：SPP 第 201 号文件涵盖设计前期服务，SPP 第 202 号文件涵盖常规设计服务。全套设计及监理服务通常为总建设造价的 8–12%。实际费用取决于项目类型、服务范围及复杂程度。欢迎联系 FPA Design Consultancy 获取个性化报价。',
         },
         {
           question: '在菲律宾申请建筑许可证需要持牌建筑师吗？',
@@ -892,7 +892,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: 'FPA Design Consultancy は登録建築事務所ですか？', answer: 'はい。FPA Design Consultancy は Arch. Friendzel B. Pengi, UAP が率いています。共和国法第 9266 号に基づきフィリピン専門職規制委員会（PRC）に登録された建築士であり、フィリピン建築家連合（UAP）の会員です。' },
         { question: 'バギオ市以外のお客様にも対応していますか？', answer: 'はい。フィリピン全土および海外のお客様に対応しており、世界各地のフィリピン人のご家族や企業にリモートでのご相談・設計サービスを提供しています。' },
-        { question: 'FPA Design Consultancy でプロジェクトを始めるには？', answer: 'お問い合わせページからご連絡いただくか、お電話ください。まず無料の初回相談でプロジェクトの目的、敷地の状況、ご予算を伺い、最適なサービス内容をご提案します。' },
+        { question: 'FPA Design Consultancy でプロジェクトを始めるには？', answer: 'お問い合わせページからご連絡いただくか、お電話ください。まず初回相談でプロジェクトの目的、敷地の状況、ご予算を伺い、最適なサービス内容をご提案します。' },
         { question: '住宅と商業施設の両方に対応していますか？', answer: 'はい。フィリピン各地の戸建て住宅、多層階住宅、商業オフィスビル、インテリア改修などの実績があります。' },
       ],
     },
@@ -902,7 +902,7 @@ export const t: Record<Language, Translations> = {
       heading2: '未来を築く。',
       sub: 'バギオ市にある、有資格建築家の設計事務所です。北ルソン全域で住宅・商業建築・インテリアの設計、建築許可図面の作成、施工監理を行い、海外で働くフィリピン人（OFW）の方にもリモートで対応しています。',
       cta1: '実績を見る',
-      cta2: '無料相談を予約する',
+      cta2: '相談を予約する',
       labels: ['商業建築', '住宅デザイン', 'モダンリビング'],
     },
     about: {
@@ -949,7 +949,7 @@ export const t: Record<Language, Translations> = {
       tag: 'プロジェクトを始める',
       heading1: '特別な何かを',
       heading2: '創り上げませんか？',
-      desc: '新築住宅、商業施設、あるいは内装リノベーションをご検討中の方も、ぜひお気軽にご相談ください。無料相談を受け付けています。',
+      desc: '新築住宅、商業施設、あるいは内装リノベーションをご検討中の方も、ぜひお気軽にご相談ください。',
       cta1: '相談を予約する',
       cta2: 'お電話はこちら',
       emailLabel: 'メール',
@@ -1057,12 +1057,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: 'メッセージを送る', description: 'フォーム、WhatsApp、Viber、Messenger、メールでいつでもご連絡ください。プロジェクトの種類、所在地、規模、ご予算、スケジュールをお知らせください。' },
         { title: 'ご返信', description: 'すべてのお問い合わせに1〜2営業日以内にご返信します。' },
-        { title: '無料相談', description: 'ご要望、敷地の状況、ご予算を伺い（バギオ以外の方はビデオ通話で）、最適なサービス内容をご提案します。' },
+        { title: '初回相談', description: 'ご要望、敷地の状況、ご予算を伺い（バギオ以外の方はビデオ通話で）、最適なサービス内容をご提案します。' },
         { title: '詳細なお見積もり', description: 'プロジェクトに合わせた項目別のお見積もりをお送りします。ご契約の義務はありません。ご承認後に設計を開始します。' },
       ],
       faq: [
         { question: '返信までどのくらいかかりますか？', answer: 'すべてのお問い合わせに1〜2営業日以内にご返信します。WhatsApp、Viber、Messenger、メールは24時間いつでもご利用いただけます。' },
-        { question: '初回相談は無料ですか？', answer: 'はい、初回相談は無料です。その後、プロジェクトに合わせた項目別のお見積もりをお送りします。ご契約の義務はありません。' },
+        { question: '初回相談の後はどうなりますか？', answer: 'プロジェクトに合わせた項目別のお見積もりをお送りします。ご契約の義務はありません。' },
         { question: '最初のメッセージには何を書けばよいですか？', answer: 'プロジェクトの種類、所在地、おおよその床面積または敷地面積、ご予算、スケジュールをお知らせください。敷地や既存建物の写真もあると助かります。' },
         { question: 'バギオ市以外や海外の方にも対応していますか？', answer: 'はい。バギオ市、ラ・ウニオン、イフガオ、ヌエバ・ビスカヤ、南イロコスでは現地対応、フィリピン国内のその他の地域や海外のお客様にはリモートで対応しています。' },
         { question: '事務所を訪問できますか？', answer: 'はい、予約制です。事前にメッセージまたはお電話で日時をご相談ください。事務所には駐車場があります。' },
@@ -1099,7 +1099,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: 'フィリピンで建築士に依頼する費用はいくらですか？',
-          answer: 'フィリピンの建築士費用は、建築士法（共和国法第 9266 号）に基づき採用された 2010 年版「専門業務基準（SPP）」を指針としています。SPP 文書 201 が設計前業務、SPP 文書 202 が通常の設計業務を定めています。設計・監理のフルサービスで総工事費の 8〜12% が目安です。実際の費用はプロジェクトの種別・範囲・複雑さによって異なります。FPA Design Consultancy では無料の初回相談を承っておりますので、お気軽にご連絡ください。',
+          answer: 'フィリピンの建築士費用は、建築士法（共和国法第 9266 号）に基づき採用された 2010 年版「専門業務基準（SPP）」を指針としています。SPP 文書 201 が設計前業務、SPP 文書 202 が通常の設計業務を定めています。設計・監理のフルサービスで総工事費の 8〜12% が目安です。実際の費用はプロジェクトの種別・範囲・複雑さによって異なります。お見積もりについては、FPA Design Consultancy までお気軽にお問い合わせください。',
         },
         {
           question: 'フィリピンで建築許可申請に建築士は必要ですか？',
@@ -1160,7 +1160,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: 'FPA Design Consultancy는 면허를 보유한 건축 사무소인가요?', answer: '네. FPA Design Consultancy는 Arch. Friendzel B. Pengi, UAP가 이끌고 있습니다. 그는 공화국법 제9266호에 따라 필리핀 전문직규제위원회(PRC)에 등록된 면허 건축가이며 필리핀 건축가 연합(UAP) 회원입니다.' },
         { question: '바기오시 외 지역의 고객도 서비스하나요?', answer: '네. 필리핀 전역과 해외의 고객을 대상으로 하며, 전 세계의 필리핀 가족과 기업에 원격 상담 및 설계 서비스를 제공합니다.' },
-        { question: 'FPA Design Consultancy와 프로젝트를 시작하려면 어떻게 하나요?', answer: '문의 페이지로 연락하시거나 직접 전화 주세요. 먼저 무료 초기 상담을 통해 프로젝트 목표, 부지 조건, 예산을 파악한 뒤 적합한 서비스 범위를 제안해 드립니다.' },
+        { question: 'FPA Design Consultancy와 프로젝트를 시작하려면 어떻게 하나요?', answer: '문의 페이지로 연락하시거나 직접 전화 주세요. 먼저 초기 상담을 통해 프로젝트 목표, 부지 조건, 예산을 파악한 뒤 적합한 서비스 범위를 제안해 드립니다.' },
         { question: '주거용과 상업용 프로젝트를 모두 진행하나요?', answer: '네. 필리핀 전역의 단독 주택, 다층 주택, 상업용 오피스 건물, 인테리어 리노베이션 프로젝트 실적이 있습니다.' },
       ],
     },
@@ -1325,12 +1325,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: '메시지 보내기', description: '문의 양식, WhatsApp, Viber, Messenger, 이메일로 언제든 연락하세요. 프로젝트 유형, 위치, 규모, 예산 범위, 일정을 알려 주세요.' },
         { title: '답변 드리기', description: '모든 문의에 영업일 기준 1–2일 이내에 답변드립니다.' },
-        { title: '무료 상담', description: '목표, 부지 조건, 예산을 함께 검토하고(바기오 외 지역은 화상 통화로) 적합한 서비스 범위를 제안해 드립니다.' },
+        { title: '초기 상담', description: '목표, 부지 조건, 예산을 함께 검토하고(바기오 외 지역은 화상 통화로) 적합한 서비스 범위를 제안해 드립니다.' },
         { title: '상세 견적', description: '프로젝트에 맞춘 항목별 견적을 받으시며, 의무는 없습니다. 승인하시면 설계를 시작합니다.' },
       ],
       faq: [
         { question: '답변은 얼마나 빨리 받을 수 있나요?', answer: '모든 문의에 영업일 기준 1–2일 이내에 답변드립니다. WhatsApp, Viber, Messenger, 이메일로 24시간 언제든 메시지를 보내실 수 있습니다.' },
-        { question: '첫 상담은 무료인가요?', answer: '네. 첫 상담은 무료입니다. 이후 프로젝트에 맞춘 항목별 견적을 보내 드리며, 진행할 의무는 없습니다.' },
+        { question: '첫 상담 후에는 어떻게 되나요?', answer: '프로젝트에 맞춘 항목별 견적을 보내 드리며, 진행할 의무는 없습니다.' },
         { question: '첫 메시지에는 무엇을 적어야 하나요?', answer: '프로젝트 유형, 위치, 대략적인 연면적 또는 대지 면적, 예산 범위, 일정을 알려 주세요. 부지나 기존 건물 사진이 있으면 더 좋습니다.' },
         { question: '바기오시 외 지역이나 해외 고객도 가능한가요?', answer: '네. 바기오시, 라우니온, 이푸가오, 누에바비스카야, 일로코스수르에서는 현장 서비스를, 필리핀 전역과 해외 고객에게는 원격 서비스를 제공합니다.' },
         { question: '사무실을 방문할 수 있나요?', answer: '네, 예약제로만 가능합니다. 먼저 메시지나 전화로 날짜와 시간을 정해 주세요. 사무실에 주차 공간이 있습니다.' },
@@ -1367,7 +1367,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: '필리핀에서 건축가를 고용하는 비용은 얼마인가요?',
-          answer: '필리핀 건축가 수임료는 건축법(공화국법 제9266호)에 따라 채택된 2010년판 건축가 전문 업무 기준(SPP)을 기준으로 합니다. SPP 문서 201은 설계 전 단계 서비스를, SPP 문서 202는 일반 설계 서비스를 다룹니다. 설계 및 감리 전체 서비스의 경우 총 공사비의 8–12% 수준이 일반적입니다. 실제 비용은 프로젝트 유형, 범위, 복잡도에 따라 달라집니다. FPA Design Consultancy는 무료 초기 상담을 제공하오니 맞춤 견적을 위해 문의해 주세요.',
+          answer: '필리핀 건축가 수임료는 건축법(공화국법 제9266호)에 따라 채택된 2010년판 건축가 전문 업무 기준(SPP)을 기준으로 합니다. SPP 문서 201은 설계 전 단계 서비스를, SPP 문서 202는 일반 설계 서비스를 다룹니다. 설계 및 감리 전체 서비스의 경우 총 공사비의 8–12% 수준이 일반적입니다. 실제 비용은 프로젝트 유형, 범위, 복잡도에 따라 달라집니다. 맞춤 견적은 FPA Design Consultancy로 문의해 주세요.',
         },
         {
           question: '필리핀에서 건축 허가를 받으려면 면허 건축가가 필요한가요?',
@@ -1428,7 +1428,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: 'هل FPA Design Consultancy مكتب معماري مرخّص؟', answer: 'نعم. يقود FPA Design Consultancy المهندس المعماري Arch. Friendzel B. Pengi, UAP، وهو مهندس معماري مرخّص ومسجّل لدى هيئة التنظيم المهني (PRC) بموجب القانون الجمهوري رقم 9266، وعضو في اتحاد المعماريين الفلبينيين (UAP).' },
         { question: 'هل تخدمون عملاء خارج مدينة باغيو؟', answer: 'نعم. نخدم العملاء في جميع أنحاء الفلبين وخارجها، ونقدم الاستشارات والتصميم عن بُعد للعائلات والشركات الفلبينية حول العالم.' },
-        { question: 'كيف أبدأ مشروعاً مع FPA Design Consultancy؟', answer: 'تواصل معنا عبر صفحة الاتصال أو اتصل بنا مباشرة. نبدأ باستشارة أولية مجانية لفهم أهداف مشروعك وظروف الموقع والميزانية، ثم نقترح نطاق الخدمات المناسب.' },
+        { question: 'كيف أبدأ مشروعاً مع FPA Design Consultancy؟', answer: 'تواصل معنا عبر صفحة الاتصال أو اتصل بنا مباشرة. نبدأ باستشارة أولية لفهم أهداف مشروعك وظروف الموقع والميزانية، ثم نقترح نطاق الخدمات المناسب.' },
         { question: 'هل تتعاملون مع المشاريع السكنية والتجارية معاً؟', answer: 'نعم. تشمل أعمالنا منازل لعائلة واحدة ومنازل متعددة الطوابق ومباني مكاتب تجارية ومشاريع تجديد داخلي في أنحاء الفلبين.' },
       ],
     },
@@ -1485,7 +1485,7 @@ export const t: Record<Language, Translations> = {
       tag: 'ابدأ مشروعك',
       heading1: 'هل أنتم مستعدون لبناء',
       heading2: 'شيء استثنائي؟',
-      desc: 'سواء كنتم تخططون لمنزل جديد أو مبنى تجاري أو تجديد داخلي — يسعدنا الاستماع إلى مشروعكم. تواصلوا معنا للحصول على استشارة مجانية دون أي التزام.',
+      desc: 'سواء كنتم تخططون لمنزل جديد أو مبنى تجاري أو تجديد داخلي — يسعدنا الاستماع إلى مشروعكم. تواصلوا معنا للحصول على استشارة.',
       cta1: 'حجز موعد استشارة',
       cta2: 'اتصل بنا الآن',
       emailLabel: 'البريد الإلكتروني',
@@ -1593,12 +1593,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: 'أرسل رسالتك', description: 'استخدم النموذج أو WhatsApp أو Viber أو Messenger أو البريد الإلكتروني في أي وقت. أخبرنا بنوع المشروع وموقعه ومساحته والميزانية التقريبية والجدول الزمني.' },
         { title: 'نرد عليك', description: 'نرد على كل استفسار خلال 1–2 يوم عمل.' },
-        { title: 'استشارة مجانية', description: 'نناقش أهدافك وظروف الموقع والميزانية (عبر مكالمة فيديو إن كنت خارج باغيو)، ونقترح نطاق الخدمات المناسب.' },
+        { title: 'استشارة أولية', description: 'نناقش أهدافك وظروف الموقع والميزانية (عبر مكالمة فيديو إن كنت خارج باغيو)، ونقترح نطاق الخدمات المناسب.' },
         { title: 'عرض سعر مفصل', description: 'تتلقى عرض سعر مفصلاً خاصاً بمشروعك دون أي التزام. يبدأ التصميم بعد موافقتك.' },
       ],
       faq: [
         { question: 'ما سرعة ردكم؟', answer: 'نرد على كل استفسار خلال 1–2 يوم عمل. يمكنك مراسلتنا في أي وقت، فـ WhatsApp وViber وMessenger والبريد الإلكتروني متاحة على مدار الساعة.' },
-        { question: 'هل الاستشارة الأولى مجانية؟', answer: 'نعم. الاستشارة الأولى مجانية، وبعدها تتلقى عرض سعر مفصلاً خاصاً بمشروعك دون أي التزام بالمتابعة.' },
+        { question: 'ماذا يحدث بعد الاستشارة الأولى؟', answer: 'تتلقى عرض سعر مفصلاً خاصاً بمشروعك دون أي التزام بالمتابعة.' },
         { question: 'ماذا أكتب في رسالتي الأولى؟', answer: 'نوع المشروع والموقع والمساحة التقريبية للبناء أو الأرض والميزانية والجدول الزمني. تساعد أيضاً صور الأرض أو المبنى القائم.' },
         { question: 'هل تعملون مع عملاء خارج مدينة باغيو أو خارج الفلبين؟', answer: 'نعم. نقدم خدماتنا في الموقع في مدينة باغيو ولا يونيون وإيفوغاو ونويفا فيزكايا وإيلوكوس سور، وعن بُعد للعملاء في أي مكان في الفلبين وخارجها.' },
         { question: 'هل يمكنني زيارة مكتبكم؟', answer: 'نعم، بموعد مسبق فقط. راسلونا أو اتصلوا بنا أولاً لتحديد اليوم والوقت. يتوفر موقف للسيارات في المكتب.' },
@@ -1635,7 +1635,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: 'كم تكلف خدمات المهندس المعماري في الفلبين؟',
-          answer: 'تسترشد رسوم المهندسين المعماريين في الفلبين بمعايير الممارسة المهنية (SPP) للمعماريين، إصدار 2010 المعتمد بموجب قانون العمارة (القانون الجمهوري رقم 9266): الوثيقة SPP 201 لخدمات ما قبل التصميم، والوثيقة SPP 202 لخدمات التصميم الاعتيادية. وتتراوح الرسوم عادةً بين 8–12% من التكلفة الإجمالية للبناء مقابل خدمات التصميم والإشراف الكاملة، وفقاً لوثيقة UAP رقم 201. تعتمد الرسوم الفعلية على نوع المشروع ونطاقه وتعقيده. تقدم FPA Design Consultancy استشارة أولية مجانية — تواصل معنا للحصول على عرض سعر مخصص.',
+          answer: 'تسترشد رسوم المهندسين المعماريين في الفلبين بمعايير الممارسة المهنية (SPP) للمعماريين، إصدار 2010 المعتمد بموجب قانون العمارة (القانون الجمهوري رقم 9266): الوثيقة SPP 201 لخدمات ما قبل التصميم، والوثيقة SPP 202 لخدمات التصميم الاعتيادية. وتتراوح الرسوم عادةً بين 8–12% من التكلفة الإجمالية للبناء مقابل خدمات التصميم والإشراف الكاملة، وفقاً لوثيقة UAP رقم 201. تعتمد الرسوم الفعلية على نوع المشروع ونطاقه وتعقيده. تواصل مع FPA Design Consultancy للحصول على عرض سعر مخصص.',
         },
         {
           question: 'هل أحتاج إلى مهندس معماري مرخص للحصول على تصريح بناء في الفلبين؟',
@@ -1696,7 +1696,7 @@ export const t: Record<Language, Translations> = {
       servicesFaq: [
         { question: '¿Es FPA Design Consultancy una firma de arquitectura con licencia?', answer: 'Sí. FPA Design Consultancy está dirigida por Arch. Friendzel B. Pengi, UAP, arquitecto con licencia registrado en la Comisión de Regulación Profesional (PRC) conforme a la Ley de la República 9266 y miembro de United Architects of the Philippines.' },
         { question: '¿Atienden a clientes fuera de Baguio City?', answer: 'Sí. Atendemos a clientes en todo Filipinas y en el extranjero, con consultas y servicios de diseño a distancia para familias y empresas filipinas de todo el mundo.' },
-        { question: '¿Cómo inicio un proyecto con FPA Design Consultancy?', answer: 'Contáctenos a través de nuestra página de contacto o llámenos directamente. Empezamos con una consulta inicial gratuita para entender los objetivos de su proyecto, las condiciones del terreno y su presupuesto, y luego le recomendamos el alcance de servicios adecuado.' },
+        { question: '¿Cómo inicio un proyecto con FPA Design Consultancy?', answer: 'Contáctenos a través de nuestra página de contacto o llámenos directamente. Empezamos con una consulta inicial para entender los objetivos de su proyecto, las condiciones del terreno y su presupuesto, y luego le recomendamos el alcance de servicios adecuado.' },
         { question: '¿Realizan proyectos residenciales y comerciales?', answer: 'Sí. Nuestro portafolio incluye viviendas unifamiliares, casas de varios pisos, edificios de oficinas comerciales y proyectos de renovación de interiores en todo Filipinas.' },
       ],
     },
@@ -1861,12 +1861,12 @@ export const t: Record<Language, Translations> = {
       steps: [
         { title: 'Envíe su Mensaje', description: 'Use el formulario, WhatsApp, Viber, Messenger o correo electrónico, a cualquier hora. Indíquenos el tipo de proyecto, la ubicación, el tamaño, el rango de presupuesto y los plazos.' },
         { title: 'Le Respondemos', description: 'Respondemos a cada consulta en 1–2 días hábiles.' },
-        { title: 'Consulta Gratuita', description: 'Hablamos de sus objetivos, las condiciones del terreno y su presupuesto (por videollamada si está fuera de Baguio) y le recomendamos el alcance de servicios adecuado.' },
+        { title: 'Consulta Inicial', description: 'Hablamos de sus objetivos, las condiciones del terreno y su presupuesto (por videollamada si está fuera de Baguio) y le recomendamos el alcance de servicios adecuado.' },
         { title: 'Cotización Detallada', description: 'Recibe una cotización detallada y específica para su proyecto, sin compromiso. El diseño comienza cuando usted la aprueba.' },
       ],
       faq: [
         { question: '¿Qué tan rápido responden?', answer: 'Respondemos a cada consulta en 1–2 días hábiles. Puede escribirnos en cualquier momento: WhatsApp, Viber, Messenger y el correo están disponibles 24/7.' },
-        { question: '¿La primera consulta es gratuita?', answer: 'Sí. La consulta inicial es gratuita. Después recibe una cotización detallada y específica para su proyecto, sin compromiso de continuar.' },
+        { question: '¿Qué sigue después de la primera consulta?', answer: 'Recibe una cotización detallada y específica para su proyecto, sin compromiso de continuar.' },
         { question: '¿Qué debo incluir en mi primer mensaje?', answer: 'El tipo de proyecto, la ubicación, el área aproximada de construcción o del terreno, su rango de presupuesto y los plazos. Las fotos del terreno o del edificio existente también ayudan.' },
         { question: '¿Trabajan con clientes fuera de Baguio City o en el extranjero?', answer: 'Sí. Trabajamos en sitio en Baguio City, La Union, Ifugao, Nueva Vizcaya e Ilocos Sur, y a distancia con clientes en cualquier lugar de Filipinas y del extranjero.' },
         { question: '¿Puedo visitar su oficina?', answer: 'Sí, solo con cita previa. Escríbanos o llámenos antes para acordar el día y la hora. La oficina tiene estacionamiento.' },
@@ -1903,7 +1903,7 @@ export const t: Record<Language, Translations> = {
       items: [
         {
           question: '¿Cuánto cuesta un arquitecto en Filipinas?',
-          answer: 'Los honorarios de los arquitectos en Filipinas se rigen por las Normas de Práctica Profesional (SPP) para arquitectos, edición de 2010 adoptada bajo la Ley de Arquitectura (RA 9266): el Documento SPP 201 para servicios de prediseño y el Documento SPP 202 para servicios de diseño regulares. Suelen oscilar entre el 8 y el 12% del costo total de construcción por servicios completos de diseño y supervisión. El honorario exacto depende del tipo, alcance y complejidad del proyecto. FPA Design Consultancy ofrece una consulta inicial gratuita — contáctenos para un presupuesto personalizado.',
+          answer: 'Los honorarios de los arquitectos en Filipinas se rigen por las Normas de Práctica Profesional (SPP) para arquitectos, edición de 2010 adoptada bajo la Ley de Arquitectura (RA 9266): el Documento SPP 201 para servicios de prediseño y el Documento SPP 202 para servicios de diseño regulares. Suelen oscilar entre el 8 y el 12% del costo total de construcción por servicios completos de diseño y supervisión. El honorario exacto depende del tipo, alcance y complejidad del proyecto. Contacte a FPA Design Consultancy para un presupuesto personalizado.',
         },
         {
           question: '¿Necesito un arquitecto licenciado para un permiso de construcción en Filipinas?',

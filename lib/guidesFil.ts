@@ -141,7 +141,7 @@ export const filipinoGuides: Guide[] = [
       {
         heading: "Professional fee ng arkitekto",
         paragraphs: [
-          "Ginagabayan ang mga bayad ng arkitekto sa Pilipinas ng 2010 Standards of Professional Practice para sa mga arkitekto (SPP Document 201 para sa pre-design services at SPP Document 202 para sa regular design services). Para sa kumpletong serbisyo sa disenyo at superbiyon, karaniwang nasa 8–12% ito ng kabuuang gastos sa konstruksiyon, depende sa uri, laki at pagiging kumplikado ng proyekto. Nag-aalok ang FPA Design Consultancy ng libreng unang konsultasyon at nagbibigay ng quotation na naka-itemize para sa inyong proyekto.",
+          "Ginagabayan ang mga bayad ng arkitekto sa Pilipinas ng 2010 Standards of Professional Practice para sa mga arkitekto (SPP Document 201 para sa pre-design services at SPP Document 202 para sa regular design services). Para sa kumpletong serbisyo sa disenyo at superbiyon, karaniwang nasa 8–12% ito ng kabuuang gastos sa konstruksiyon, depende sa uri, laki at pagiging kumplikado ng proyekto. Nagbibigay ang FPA Design Consultancy ng quotation na naka-itemize para sa inyong proyekto.",
         ],
       },
       {
@@ -192,9 +192,9 @@ export const filipinoGuides: Guide[] = [
           "Mas mura ang stock plan sa umpisa, pero hindi ito dinisenyo para sa inyong lote, slope o mga lokal na requirement, at kailangan pa rin itong i-adapt at ipa-sign and seal sa lisensyadong arkitekto at mga engineer bago makakuha ng permit. Kadalasang nakatitipid sa konstruksiyon ang disenyong ginawa para sa inyong lote.",
       },
       {
-        question: "Libre ba ang estimate ninyo?",
+        question: "Paano makakuha ng quotation para sa disenyo?",
         answer:
-          "Nag-aalok ang FPA Design Consultancy ng libreng unang konsultasyon. Pagkatapos nito, makatatanggap kayo ng quotation na naka-itemize para sa disenyo ng inyong proyekto.",
+          "Makipag-ugnayan sa FPA Design Consultancy. Pagkatapos ng unang konsultasyon, makatatanggap kayo ng quotation na naka-itemize para sa disenyo ng inyong proyekto.",
       },
     ],
     relatedServiceSlugs: ["architectural-design", "construction-project-management"],

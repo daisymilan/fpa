@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: languageAlternates("/contact", "en"),
   openGraph: {
     title: "Contact FPA Design Consultancy | Architect in Baguio City",
-    description: "Reach out for a free consultation — architectural design, interior design, renovation, and building permits. Call +63 969 180 7841.",
+    description: "Book a consultation — architectural design, interior design, renovation, and building permits. Call +63 969 180 7841.",
     url: "https://www.fp-architect.com/contact",
     images: [{ url: "/images/og/default.jpg", width: 1200, height: 630 }],
   },
@@ -34,7 +34,7 @@ const contactPageSchema = {
   name: "Contact FPA Design Consultancy — Architect in Baguio City",
   url: `${baseUrl}/contact`,
   description:
-    "Contact FPA Design Consultancy to start your architectural design, interior design, renovation, or building permit project. Free initial consultation available.",
+    "Contact FPA Design Consultancy to start your architectural design, interior design, renovation, or building permit project.",
   mainEntity: { "@id": `${baseUrl}/#business` },
   breadcrumb: { "@id": `${baseUrl}/contact#breadcrumb` },
 };

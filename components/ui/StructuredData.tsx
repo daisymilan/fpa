@@ -101,7 +101,7 @@ export default function StructuredData() {
         potentialAction: [
           {
             "@type": "ReserveAction",
-            name: "Book a Free Consultation",
+            name: "Book a Consultation",
             target: {
               "@type": "EntryPoint",
               urlTemplate: `${baseUrl}/contact`,

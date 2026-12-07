@@ -36,7 +36,7 @@ const steps = [
   {
     title: "Video Consultation",
     description:
-      "We start with a video call about your lot, your plans, your budget and your timeline. The initial consultation is free, and you leave it with a clear project timeline.",
+      "We start with a video call about your lot, your plans, your budget and your timeline. You leave it with a clear project timeline.",
   },
   {
     title: "Design & 3D Visualization",
@@ -97,7 +97,7 @@ const faqs = [
   {
     question: "How much does it cost?",
     answer:
-      "Architectural fees follow the UAP schedule of fees and depend on the project's type, size and scope. After the free initial consultation, we give you a project-specific, itemised quotation.",
+      "Architectural fees follow the UAP schedule of fees and depend on the project's type, size and scope. After the initial consultation, we give you a project-specific, itemised quotation.",
   },
 ];
 

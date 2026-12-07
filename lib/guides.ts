@@ -167,7 +167,7 @@ export const guides: Guide[] = [
       {
         heading: "Architect's fees",
         paragraphs: [
-          "Architect fees in the Philippines are guided by the 2010 Standards of Professional Practice for architects (SPP Document 201 for pre-design services and SPP Document 202 for regular design services). For full design and supervision services they typically range from 8–12% of the total construction cost, depending on the project type, size and complexity. FPA Design Consultancy offers a free initial consultation and gives a project-specific, itemized quotation.",
+          "Architect fees in the Philippines are guided by the 2010 Standards of Professional Practice for architects (SPP Document 201 for pre-design services and SPP Document 202 for regular design services). For full design and supervision services they typically range from 8–12% of the total construction cost, depending on the project type, size and complexity. FPA Design Consultancy gives a project-specific, itemized quotation.",
         ],
       },
       {
@@ -218,9 +218,9 @@ export const guides: Guide[] = [
           "A stock plan costs less up front, but it isn't designed for your lot, slope or local requirements, and it still has to be adapted and signed and sealed by a licensed architect and engineers before you can get a permit. A design made for your lot often saves money during construction.",
       },
       {
-        question: "Do you give free estimates?",
+        question: "How do I get a quotation for the design?",
         answer:
-          "FPA Design Consultancy offers a free initial consultation. After it, you receive a project-specific, itemized quotation for the design work.",
+          "Contact FPA Design Consultancy. After an initial consultation, you receive a project-specific, itemized quotation for the design work.",
       },
     ],
     relatedServiceSlugs: ["architectural-design", "construction-project-management"],
@@ -428,11 +428,6 @@ export const guides: Guide[] = [
         question: "Can I hire an architect for the permit plans only?",
         answer:
           "Yes. Design-only services cost less than full design and supervision. The plans still need to be signed and sealed by a licensed architect and licensed engineers to get a building permit.",
-      },
-      {
-        question: "Do you charge for the first consultation?",
-        answer:
-          "No. FPA Design Consultancy offers a free initial consultation. Afterwards you receive a project-specific, itemized quotation.",
       },
     ],
     relatedServiceSlugs: ["architectural-design", "construction-supervision", "building-permit-documentation"],
