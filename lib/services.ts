@@ -397,7 +397,7 @@ export const services: ServiceData[] = [
   },
   {
     slug: "building-permit-documentation",
-    updated: "2026-10-21",
+    updated: "2026-12-18",
     title: "Building Permit Documentation",
     metaTitle:
       "Building Permits, Philippines | FPA Design Consultancy",
@@ -435,7 +435,7 @@ export const services: ServiceData[] = [
       {
         question: "How long does a building permit take in the Philippines?",
         answer:
-          "Processing times vary by LGU. In Baguio City and Benguet, standard residential permits typically take 3–8 weeks. FPA Design Consultancy handles all documentation and conducts regular LGU follow-up to expedite the process.",
+          "By law, once the plans meet the Building Code and the fees are paid, the Building Official must issue the permit within 15 days (PD 1096, Section 304), and the Ease of Doing Business law (RA 11032) limits processing of a complete application to 3, 7 or 20 working days depending on the kind of application. Preparing the documents and making any corrections the office asks for take time on top of that. FPA Design Consultancy handles all the documentation and follows up regularly with the LGU.",
       },
       {
         question:

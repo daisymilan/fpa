@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-17
 - **Decided by:** Not confirmed. Proposed in the 2026-12-16 audit (finding F-03); the user asked on 2026-12-17 to "fix everything that needed to be fixed".
-- **Status:** Decided
+- **Status:** Superseded by [2026-12-18-name-non-official-sources.md](2026-12-18-name-non-official-sources.md)
 
 ## Context
 The guides make legal and numeric claims (PD 1096, RA 9266, the SPP fee documents, CBAO and BFP requirements, cost ranges) but named no source. Readers, search engines and AI assistants trust a claim more when they can check it.

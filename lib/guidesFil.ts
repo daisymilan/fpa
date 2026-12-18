@@ -12,7 +12,7 @@ export const filipinoGuides: Guide[] = [
     excerpt:
       "Ang mga dokumento, plano at clearance na kailangan bago magpatayo sa Baguio City, at ang proseso mula locational clearance hanggang occupancy permit.",
     published: "2026-10-22",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
     readingMinutes: 7,
     intro:
       "Kailangan ng building permit ang bawat bagong bahay, extension o malaking renovation sa Baguio City bago magsimula ang trabaho. Itinatakda ito ng National Building Code of the Philippines (PD 1096), at sa Baguio, ang City Buildings and Architecture Office (CBAO) ang naglalabas ng permit. May sarili itong opisina na hiwalay sa City Hall. Inililista ng gabay na ito ang karaniwang kailangan sa aplikasyon at kung paano tumatakbo ang proseso. Nagbabago paminsan-minsan ang mga requirement, kaya laging alamin muna sa CBAO ang kasalukuyang checklist bago mag-file.",
@@ -72,7 +72,7 @@ export const filipinoGuides: Guide[] = [
       {
         heading: "Gaano ito katagal",
         paragraphs: [
-          "Karaniwang tumatagal nang mga 4–12 linggo ang proseso, depende sa kung gaano kakumpleto ang mga dokumento at kung gaano kaabala ang opisina. Ang kulang o hindi pirmadong dokumento ang pinakakaraniwang dahilan ng pagkaantala, kaya sulit na magsumite ng kumpleto at nasuring set sa unang pagkakataon.",
+          "Kapag pasado na sa Building Code ang mga plano at nabayaran na ang fees, dapat ilabas ng Building Official ang permit sa loob ng 15 araw (PD 1096, Seksiyon 304). Nililimitahan din ng Ease of Doing Business law (RA 11032) kung gaano katagal puwedeng iproseso ng opisina ang kumpletong aplikasyon: 3, 7 o 20 working days depende sa uri ng aplikasyon, at puwede itong palawigin nang isang beses. Nakalista sa Citizen's Charter ng bawat opisina ang kanilang processing time. Dagdag na oras pa ang paghahanda ng mga plano, pagkuha ng mga clearance at pag-aayos ng anumang ipinapaayos ng opisina. Ang kulang o hindi pirmadong dokumento ang pinakakaraniwang dahilan ng pagkaantala, kaya sulit na magsumite ng kumpleto at nasuring set sa unang pagkakataon.",
           "Kapag nailabas na, mawawalan ng bisa ang permit kung hindi nasimulan ang trabaho sa loob ng isang taon, o kung natigil o naiwan ang trabaho nang 120 araw.",
         ],
       },
@@ -105,7 +105,7 @@ export const filipinoGuides: Guide[] = [
         title: "Presidential Decree No. 1096: National Building Code of the Philippines",
         publisher: "Official Gazette of the Republic of the Philippines",
         url: "https://www.officialgazette.gov.ph/1977/02/19/presidential-decree-no-1096-s-1977/",
-        note: "Seksiyon 301: kailangan ng permit bago magtayo, magbago o gumiba ng gusali. Seksiyon 305: kailan nawawalan ng bisa ang permit. Seksiyon 309: Certificate of Occupancy.",
+        note: "Seksiyon 301: kailangan ng permit bago magtayo, magbago o gumiba ng gusali. Seksiyon 304: inilalabas ang permit sa loob ng 15 araw mula sa pagbabayad ng fees, kapag pasado na sa Code ang mga plano. Seksiyon 305: kailan nawawalan ng bisa ang permit. Seksiyon 309: Certificate of Occupancy.",
       },
       {
         title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
@@ -119,6 +119,12 @@ export const filipinoGuides: Guide[] = [
         url: "https://www.lawphil.net/statutes/repacts/ra2004/ra_9266_2004.html",
         note: "Seksiyon 20 at 25: dapat may tatak at pirma ng rehistradong arkitekto ang mga dokumentong pang-arkitektura.",
       },
+      {
+        title: "Republic Act No. 11032: Ease of Doing Business and Efficient Government Service Delivery Act of 2018",
+        publisher: "The LawPhil Project",
+        url: "https://www.lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html",
+        note: "Seksiyon 9: dapat aksiyunan ng opisina ng gobyerno ang kumpletong aplikasyon sa loob ng 3, 7 o 20 working days depende sa uri nito, at puwede lang itong palawigin nang isang beses, nang nakasulat.",
+      },
     ],
   },
   {
@@ -130,7 +136,7 @@ export const filipinoGuides: Guide[] = [
     excerpt:
       "Presyo kada square meter ayon sa finish, magkano ang arkitekto, mga gastusing madalas makalimutan, at halimbawang budget para sa bahay ng pamilya.",
     published: "2026-10-22",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
     readingMinutes: 6,
     intro:
       "Ang tapat na sagot: depende ito sa laki ng bahay, sa finish at sa lote. Ibinibigay ng gabay na ito ang mga range na ginagamit sa pagpaplano ngayong 2026, ipinaliliwanag kung ano ang kakaiba sa Baguio, at may halimbawang computation para makapagtakda kayo ng makatotohanang budget bago makipag-usap sa contractor.",
@@ -138,16 +144,16 @@ export const filipinoGuides: Guide[] = [
       {
         heading: "Gastos sa konstruksiyon kada square meter (2026)",
         paragraphs: [
-          "Ayon sa mga nailathalang estimate ngayong 2026 para sa mga bahay sa Pilipinas, ganito ang tantiyang range para sa konstruksiyon lang, kada square meter ng floor area:",
+          "Ayon sa isang nailathalang estimate ngayong 2026 mula sa property website na Listd.ph, ganito ang range para sa konstruksiyon lang, kada square meter ng floor area:",
         ],
         list: [
           "Basic finish: mga ₱28,000–₱35,000 kada m²",
-          "Standard / mid-range finish: mga ₱35,000–₱50,000 kada m²",
+          "Standard / mid-range finish: mga ₱36,000–₱50,000 kada m²",
           "High-end finish: mga ₱50,000–₱75,000 kada m²",
           "Luxury: ₱75,000 kada m² pataas",
         ],
         note:
-          "Pang-planning ang mga figure na ito, hindi quotation. Nagbabago ang presyo ng materyales, at puwedeng magkaiba nang malaki ang gastos ng iisang bahay sa dalawang magkaibang lote.",
+          "Pang-planning ang mga figure na ito, hindi quotation. Iba-iba ang ibang estimate, nagbabago ang presyo ng materyales, at puwedeng magkaiba nang malaki ang gastos ng iisang bahay sa dalawang magkaibang lote.",
       },
       {
         heading: "Bakit iba ang pagpapatayo sa Baguio",
@@ -204,7 +210,7 @@ export const filipinoGuides: Guide[] = [
       {
         question: "Magkano ang 2-storey na bahay sa Baguio?",
         answer:
-          "Depende ito sa floor area at finish. Bilang planning figure, mga ₱35,000–₱50,000 kada square meter ang standard-finish na bahay, kaya ang 120 m² na dalawang-palapag na bahay ay mga ₱4.2–₱6 milyon para sa konstruksiyon lang, hindi pa kasama ang design fees, permit at site work.",
+          "Depende ito sa floor area at finish. Bilang planning figure, mga ₱36,000–₱50,000 kada square meter ang standard-finish na bahay, kaya ang 120 m² na dalawang-palapag na bahay ay mga ₱4.3–₱6 milyon para sa konstruksiyon lang, hindi pa kasama ang design fees, permit at site work.",
       },
       {
         question: "Mas mura ba ang bumili ng house plan online?",
@@ -229,6 +235,12 @@ export const filipinoGuides: Guide[] = [
         publisher: "Professional Regulatory Board of Architecture",
         url: "https://www.architectureboard.com.ph/wp-content/uploads/2019/09/1.4-2010-SPP-for-PH-Architects.pdf",
         note: "Ang SPP Document 201 ay para sa pre-design services; ang SPP Document 202 ay para sa regular design services.",
+      },
+      {
+        title: "Cost of building a house in the Philippines",
+        publisher: "Listd.ph",
+        url: "https://listd.ph/spotlight/cost-building-house-philippines",
+        note: "Pinagmulan ng mga range ng gastos kada square meter ayon sa finish at ng payong 10–15% na contingency. Property website ito, hindi opisyal na sanggunian. Nailathala noong 30 Marso 2026, in-update noong 9 Oktubre 2026.",
       },
     ],
   },

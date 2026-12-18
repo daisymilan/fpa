@@ -292,7 +292,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: 'How long does it take to design a house?',
-          answer: 'Design timelines vary by project size and complexity. A typical single-family home takes 4–8 weeks from schematic design through final construction documents. Building permit processing at the LGU then adds another 4–12 weeks depending on your municipality. We provide a clear project timeline during your first consultation.',
+          answer: 'Design timelines vary by project size and complexity. A typical single-family home takes 4–8 weeks from schematic design through final construction documents. After that comes the building permit: by law, the Building Official must issue it within 15 days of the fees being paid, once the plans meet the Building Code. Missing documents or corrections can add time. We provide a clear project timeline during your first consultation.',
         },
         {
           question: 'What areas does FPA Design Consultancy serve?',
@@ -573,7 +573,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: 'Gaano katagal ang pagdidisenyo ng bahay?',
-          answer: 'Nag-iiba-iba ang mga timeline ng disenyo ayon sa laki at kumplikasyon ng proyekto. Ang isang karaniwang single-family home ay karaniwang tumatagal ng 4–8 linggo mula sa schematic design hanggang sa mga huling dokumento ng konstruksiyon. Ang pagpoproseso ng building permit sa LGU ay nagdadagdag ng karagdagang 4–12 linggo. Bibigyan kayo ng malinaw na timeline sa inyong unang konsultasyon.',
+          answer: 'Nag-iiba-iba ang mga timeline ng disenyo ayon sa laki at kumplikasyon ng proyekto. Ang isang karaniwang single-family home ay karaniwang tumatagal ng 4–8 linggo mula sa schematic design hanggang sa mga huling dokumento ng konstruksiyon. Kasunod nito ang building permit: ayon sa batas, dapat itong ilabas ng Building Official sa loob ng 15 araw mula sa pagbabayad ng fees, kapag pasado na sa Building Code ang mga plano. Puwedeng madagdagan ang oras kung may kulang na dokumento o kailangang ayusin. Bibigyan kayo ng malinaw na timeline sa inyong unang konsultasyon.',
         },
         {
           question: 'Aling mga lugar ang pinaglilingkuran ng FPA Design Consultancy?',
@@ -842,7 +842,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: '设计一栋住宅需要多长时间？',
-          answer: '设计周期因项目规模和复杂程度而异。一般单户住宅从概念方案到最终施工图纸约需 4–8 周。地方政府的建筑许可审批通常需要额外 4–12 周，具体取决于所在市镇。我们将在初次咨询时为您提供明确的时间节点。',
+          answer: '设计周期因项目规模和复杂程度而异。一般单户住宅从概念方案到最终施工图纸约需 4–8 周。之后是建筑许可：根据法律，图纸符合《国家建筑法》且缴清费用后，建筑官员须在 15 天内签发许可。如文件不全或需要修改，所需时间会更长。我们将在初次咨询时为您提供明确的时间节点。',
         },
         {
           question: 'FPA Design Consultancy 服务哪些地区？',
@@ -1111,7 +1111,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: '住宅の設計にはどのくらいの期間がかかりますか？',
-          answer: '設計期間はプロジェクトの規模と複雑さによって異なります。一般的な一戸建て住宅では、基本設計から最終施工図書の完成まで 4〜8 週間が目安です。LGU での建築確認申請処理にはさらに 4〜12 週間が必要です。初回相談時に明確な工程表をご提示します。',
+          answer: '設計期間はプロジェクトの規模と複雑さによって異なります。一般的な一戸建て住宅では、基本設計から最終施工図書の完成まで 4〜8 週間が目安です。その後に建築許可の手続きがあります。法律上、図面がフィリピン建築法に適合し、手数料が支払われてから 15 日以内に建築担当官が許可を発行することになっています。書類の不足や修正の指示があると、さらに時間がかかります。初回相談時に明確な工程表をご提示します。',
         },
         {
           question: 'FPA Design Consultancy のサービスエリアはどこですか？',
@@ -1380,7 +1380,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: '주택 설계에는 얼마나 걸리나요?',
-          answer: '설계 기간은 프로젝트 규모와 복잡도에 따라 다릅니다. 일반적인 단독 주택은 기본 설계부터 최종 시공 도면까지 4–8주가 소요됩니다. 이후 LGU의 건축 허가 처리에는 지자체마다 다르지만 4–12주가 추가로 필요합니다. 초기 상담 시 명확한 일정을 안내해 드립니다.',
+          answer: '설계 기간은 프로젝트 규모와 복잡도에 따라 다릅니다. 일반적인 단독 주택은 기본 설계부터 최종 시공 도면까지 4–8주가 소요됩니다. 그다음은 건축 허가입니다. 법에 따라 도면이 건축법에 맞고 수수료를 납부하면 건축 담당관이 15일 이내에 허가를 발급해야 합니다. 서류가 부족하거나 수정 요청이 있으면 시간이 더 걸릴 수 있습니다. 초기 상담 시 명확한 일정을 안내해 드립니다.',
         },
         {
           question: 'FPA Design Consultancy는 어느 지역을 서비스하나요?',
@@ -1649,7 +1649,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: 'كم من الوقت يستغرق تصميم منزل؟',
-          answer: 'تتفاوت جداول التصميم حسب حجم المشروع وتعقيده. يستغرق المنزل العائلي المعتاد 4–8 أسابيع من التصميم التخطيطي حتى وثائق البناء النهائية. تستلزم معالجة تصريح البناء في الحكومة المحلية 4–12 أسبوعاً إضافية. نقدم جدولاً زمنياً واضحاً خلال استشارتك الأولى.',
+          answer: 'تتفاوت جداول التصميم حسب حجم المشروع وتعقيده. يستغرق المنزل العائلي المعتاد 4–8 أسابيع من التصميم التخطيطي حتى وثائق البناء النهائية. بعد ذلك يأتي تصريح البناء: بموجب القانون، يجب على مسؤول البناء إصداره خلال 15 يوماً من دفع الرسوم، متى كانت المخططات مطابقة لقانون البناء. وقد يستغرق الأمر وقتاً أطول إذا نقصت بعض الوثائق أو طُلبت تعديلات. نقدم جدولاً زمنياً واضحاً خلال استشارتك الأولى.',
         },
         {
           question: 'ما المناطق التي تخدمها FPA Design Consultancy؟',
@@ -1918,7 +1918,7 @@ export const t: Record<Language, Translations> = {
         },
         {
           question: '¿Cuánto tiempo tarda el diseño de una casa?',
-          answer: 'Los plazos de diseño varían según el tamaño y la complejidad del proyecto. Una vivienda unifamiliar típica tarda entre 4 y 8 semanas desde el diseño esquemático hasta los documentos de construcción finales. El trámite del permiso de construcción ante la LGU añade entre 4 y 12 semanas adicionales según el municipio. Proporcionamos un cronograma claro durante su primera consulta.',
+          answer: 'Los plazos de diseño varían según el tamaño y la complejidad del proyecto. Una vivienda unifamiliar típica tarda entre 4 y 8 semanas desde el diseño esquemático hasta los documentos de construcción finales. Después viene el permiso de construcción: por ley, el funcionario de edificación debe emitirlo dentro de los 15 días siguientes al pago de las tasas, una vez que los planos cumplen el Código de Construcción. Si faltan documentos o se piden correcciones, puede tardar más. Proporcionamos un cronograma claro durante su primera consulta.',
         },
         {
           question: '¿Qué áreas atiende FPA Design Consultancy?',

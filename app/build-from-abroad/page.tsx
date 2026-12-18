@@ -92,7 +92,7 @@ const faqs = [
   {
     question: "How long does it take?",
     answer:
-      "A typical single-family home takes 4–8 weeks from schematic design to final construction documents. Building permit processing at the LGU then adds about 4–12 weeks, depending on the municipality.",
+      "A typical single-family home takes 4–8 weeks from schematic design to final construction documents. After that, by law the Building Official must issue the building permit within 15 days of the fees being paid, once the plans meet the Building Code. Missing documents or corrections can add time.",
   },
   {
     question: "How much does it cost?",

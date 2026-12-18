@@ -47,7 +47,7 @@ export const guides: Guide[] = [
     excerpt:
       "The documents, plans and clearances you need before you can build in Baguio City, and how the process runs from locational clearance to occupancy permit.",
     published: "2026-10-21",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
     readingMinutes: 7,
     intro:
       "Every new house, extension or major renovation in Baguio City needs a building permit before work starts. The National Building Code of the Philippines (PD 1096) requires it, and in Baguio the permit is issued by the City Buildings and Architecture Office (CBAO), which has its own office separate from City Hall. This guide lists what the application usually needs and how the process runs. Requirements change from time to time, so always check the current checklist with the CBAO before you file.",
@@ -107,7 +107,7 @@ export const guides: Guide[] = [
       {
         heading: "How long it takes",
         paragraphs: [
-          "Processing usually takes about 4–12 weeks, depending on how complete the documents are and how busy the office is. Incomplete or unsigned documents are the most common cause of delay, so it pays to submit a complete, checked set the first time.",
+          "Once the plans meet the Building Code and the fees are paid, the Building Official must issue the permit within 15 days (PD 1096, Section 304). The Ease of Doing Business law (RA 11032) also limits how long an office may take to act on a complete application: 3, 7 or 20 working days depending on the kind of application, with one extension allowed. Each office lists its processing times in its Citizen's Charter. Preparing the plans, getting the clearances and making any corrections the office asks for take time on top of that. Incomplete or unsigned documents are the most common cause of delay, so it pays to submit a complete, checked set the first time.",
           "Once issued, a permit becomes void if work doesn't start within one year, or if the work is suspended or abandoned for 120 days.",
         ],
       },
@@ -141,7 +141,7 @@ export const guides: Guide[] = [
         title: "Presidential Decree No. 1096: National Building Code of the Philippines",
         publisher: "Official Gazette of the Republic of the Philippines",
         url: "https://www.officialgazette.gov.ph/1977/02/19/presidential-decree-no-1096-s-1977/",
-        note: "Section 301: a permit is needed before building, altering or demolishing. Section 305: when a permit becomes void. Section 309: Certificate of Occupancy.",
+        note: "Section 301: a permit is needed before building, altering or demolishing. Section 304: the permit is issued within 15 days of paying the fees, once the plans meet the Code. Section 305: when a permit becomes void. Section 309: Certificate of Occupancy.",
       },
       {
         title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
@@ -155,6 +155,12 @@ export const guides: Guide[] = [
         url: "https://www.lawphil.net/statutes/repacts/ra2004/ra_9266_2004.html",
         note: "Sections 20 and 25: architectural documents must carry the seal and signature of a registered architect.",
       },
+      {
+        title: "Republic Act No. 11032: Ease of Doing Business and Efficient Government Service Delivery Act of 2018",
+        publisher: "The LawPhil Project",
+        url: "https://www.lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html",
+        note: "Section 9: a government office must act on a complete application within 3, 7 or 20 working days depending on the kind of application, and may extend this only once, in writing.",
+      },
     ],
   },
   {
@@ -166,7 +172,7 @@ export const guides: Guide[] = [
     excerpt:
       "Price per square meter by finish level, what an architect costs, the extra costs people forget, and a worked example for a typical family home.",
     published: "2026-10-21",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
     readingMinutes: 6,
     intro:
       "The honest answer is: it depends on the size of the house, the finish level and the lot. This guide gives you the ranges people use for planning in 2026, explains what makes Baguio different, and walks through an example so you can set a realistic budget before you talk to a contractor.",
@@ -174,16 +180,16 @@ export const guides: Guide[] = [
       {
         heading: "Construction cost per square meter (2026)",
         paragraphs: [
-          "Published 2026 estimates for houses in the Philippines fall roughly into these ranges for construction alone, per square meter of floor area:",
+          "One published 2026 estimate, from the property website Listd.ph, puts construction alone in these ranges, per square meter of floor area:",
         ],
         list: [
           "Basic finish: about ₱28,000–₱35,000 per m²",
-          "Standard / mid-range finish: about ₱35,000–₱50,000 per m²",
+          "Standard / mid-range finish: about ₱36,000–₱50,000 per m²",
           "High-end finish: about ₱50,000–₱75,000 per m²",
           "Luxury: ₱75,000 per m² and up",
         ],
         note:
-          "These are planning figures, not quotes. Material prices change, and the same house can cost very differently on two different lots.",
+          "These are planning figures, not quotes. Other estimates differ, material prices change, and the same house can cost very differently on two different lots.",
       },
       {
         heading: "What makes building in Baguio different",
@@ -240,7 +246,7 @@ export const guides: Guide[] = [
       {
         question: "How much does a 2-storey house cost in Baguio?",
         answer:
-          "It depends on the floor area and finish level. As a planning figure, a standard-finish house costs about ₱35,000–₱50,000 per square meter to build, so a 120 m² two-storey house is roughly ₱4.2–₱6 million for construction alone, before design fees, permits and site work.",
+          "It depends on the floor area and finish level. As a planning figure, a standard-finish house costs about ₱36,000–₱50,000 per square meter to build, so a 120 m² two-storey house is roughly ₱4.3–₱6 million for construction alone, before design fees, permits and site work.",
       },
       {
         question: "Is it cheaper to buy a house plan online?",
@@ -268,6 +274,12 @@ export const guides: Guide[] = [
         url: "https://www.architectureboard.com.ph/wp-content/uploads/2019/09/1.4-2010-SPP-for-PH-Architects.pdf",
         note: "SPP Document 201 covers pre-design services; SPP Document 202 covers regular design services.",
       },
+      {
+        title: "Cost of building a house in the Philippines",
+        publisher: "Listd.ph",
+        url: "https://listd.ph/spotlight/cost-building-house-philippines",
+        note: "Source of the cost ranges per square meter by finish level and the 10–15% contingency advice. A property website, not an official source. Published 30 March 2026, updated 9 October 2026.",
+      },
     ],
   },
   {
@@ -279,7 +291,7 @@ export const guides: Guide[] = [
     excerpt:
       "From checking the lot title to the occupancy permit: how to plan, design and build your home in the Philippines while you work overseas.",
     published: "2026-10-21",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
     readingMinutes: 8,
     intro:
       "Building a house back home is one of the biggest reasons many OFWs work abroad, and one of the easiest projects to lose money on from a distance. This guide walks through the steps in order, with the checks that protect your savings while you are away.",
@@ -320,7 +332,7 @@ export const guides: Guide[] = [
       {
         heading: "5. Get the building permit",
         paragraphs: [
-          "Your architect prepares the plans and coordinates the structural, electrical and sanitary designs. Your representative or architect then files them with the Office of the Building Official together with the lot documents and clearances. Allow about 4–12 weeks, depending on the city or municipality.",
+          "Your architect prepares the plans and coordinates the structural, electrical and sanitary designs. Your representative or architect then files them with the Office of the Building Official together with the lot documents and clearances. By law, the Building Official must issue the permit within 15 days of the fees being paid, once the plans meet the Building Code, but preparing the documents and making any corrections usually adds time. Ask your architect for a timeline for your project.",
         ],
       },
       {
@@ -360,7 +372,7 @@ export const guides: Guide[] = [
       {
         question: "How long does it take to build a house in the Philippines?",
         answer:
-          "Design for a typical single-family home takes about 4–8 weeks, and permits about 4–12 weeks more. Construction time depends on the size and the contractor, so ask for a schedule as part of the contract.",
+          "Design for a typical single-family home takes about 4–8 weeks. After that, the Building Official must issue the permit within 15 days of the fees being paid, once the plans meet the Building Code; missing documents or corrections can add time. Construction time depends on the size and the contractor, so ask for a schedule as part of the contract.",
       },
     ],
     relatedServiceSlugs: ["architectural-design", "construction-project-management", "3d-visualization-rendering"],
@@ -381,7 +393,7 @@ export const guides: Guide[] = [
         title: "Presidential Decree No. 1096: National Building Code of the Philippines",
         publisher: "Official Gazette of the Republic of the Philippines",
         url: "https://www.officialgazette.gov.ph/1977/02/19/presidential-decree-no-1096-s-1977/",
-        note: "Section 301: a permit is needed before building. Section 309: Certificate of Occupancy before the building is used.",
+        note: "Section 301: a permit is needed before building. Section 304: the permit is issued within 15 days of paying the fees, once the plans meet the Code. Section 309: Certificate of Occupancy before the building is used.",
       },
       {
         title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
