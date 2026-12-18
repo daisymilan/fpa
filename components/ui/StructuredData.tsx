@@ -213,6 +213,11 @@ export default function StructuredData() {
           "@type": "CollegeOrUniversity",
           name: "Lyceum Northwestern University",
         },
+        memberOf: {
+          "@type": "Organization",
+          name: "United Architects of the Philippines (UAP)",
+          addressCountry: "PH",
+        },
         image: `${baseUrl}/images/about/architect.jpg`,
         knowsLanguage: ["English", "Filipino", "Ilocano"],
         hasCredential: [

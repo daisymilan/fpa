@@ -86,8 +86,16 @@ export default async function ProjectPage({ params }: Props) {
             <span className="text-white/40">/</span>
             <span className="text-[#FF3B30] text-xs tracking-widest uppercase">{project.type}</span>
           </div>
-          <h1 className="display-heading text-white max-w-2xl" style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)" }}>{project.name}</h1>
-          <p className="text-white/60 mt-2 text-xs tracking-[0.2em] uppercase">{project.location}</p>
+          {/* The location is part of the H1 so that projects with the same name (two "Bungalow Residence with Loft") get distinct headings. */}
+          <h1 className="display-heading text-white max-w-2xl" style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)" }}>
+            {project.name}{" "}
+            <span
+              className="block text-white/60 mt-2 text-xs tracking-[0.2em] uppercase font-normal"
+              style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", lineHeight: 1.5 }}
+            >
+              {project.location}
+            </span>
+          </h1>
         </div>
       </section>
 

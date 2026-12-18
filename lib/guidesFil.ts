@@ -12,7 +12,7 @@ export const filipinoGuides: Guide[] = [
     excerpt:
       "Ang mga dokumento, plano at clearance na kailangan bago magpatayo sa Baguio City, at ang proseso mula locational clearance hanggang occupancy permit.",
     published: "2026-10-22",
-    updated: "2026-10-22",
+    updated: "2026-12-17",
     readingMinutes: 7,
     intro:
       "Kailangan ng building permit ang bawat bagong bahay, extension o malaking renovation sa Baguio City bago magsimula ang trabaho. Itinatakda ito ng National Building Code of the Philippines (PD 1096), at sa Baguio, ang City Buildings and Architecture Office (CBAO) ang naglalabas ng permit. May sarili itong opisina na hiwalay sa City Hall. Inililista ng gabay na ito ang karaniwang kailangan sa aplikasyon at kung paano tumatakbo ang proseso. Nagbabago paminsan-minsan ang mga requirement, kaya laging alamin muna sa CBAO ang kasalukuyang checklist bago mag-file.",
@@ -100,6 +100,26 @@ export const filipinoGuides: Guide[] = [
       { href: "/guides/building-on-sloping-lot-baguio", label: "Building on a sloping lot in Baguio (Ingles)" },
       { href: "/locations/baguio-city-architect", label: "Arkitekto sa Baguio City (Ingles)" },
     ],
+    sources: [
+      {
+        title: "Presidential Decree No. 1096: National Building Code of the Philippines",
+        publisher: "Official Gazette of the Republic of the Philippines",
+        url: "https://www.officialgazette.gov.ph/1977/02/19/presidential-decree-no-1096-s-1977/",
+        note: "Seksiyon 301: kailangan ng permit bago magtayo, magbago o gumiba ng gusali. Seksiyon 305: kailan nawawalan ng bisa ang permit. Seksiyon 309: Certificate of Occupancy.",
+      },
+      {
+        title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
+        publisher: "Department of Public Works and Highways",
+        url: "https://www.dpwh.gov.ph/DPWH/files/nbc/IRR.pdf",
+        note: "Seksiyon 302: mga dokumentong isusumite, kasama ang patunay ng pagmamay-ari (o notaryadong lease o deed of sale) at mga planong pinirmahan at tinatakan ng mga lisensyadong propesyonal. Malaking PDF, mga 110 MB.",
+      },
+      {
+        title: "Republic Act No. 9266: The Architecture Act of 2004",
+        publisher: "The LawPhil Project",
+        url: "https://www.lawphil.net/statutes/repacts/ra2004/ra_9266_2004.html",
+        note: "Seksiyon 20 at 25: dapat may tatak at pirma ng rehistradong arkitekto ang mga dokumentong pang-arkitektura.",
+      },
+    ],
   },
   {
     slug: "house-construction-cost-baguio",
@@ -110,7 +130,7 @@ export const filipinoGuides: Guide[] = [
     excerpt:
       "Presyo kada square meter ayon sa finish, magkano ang arkitekto, mga gastusing madalas makalimutan, at halimbawang budget para sa bahay ng pamilya.",
     published: "2026-10-22",
-    updated: "2026-10-22",
+    updated: "2026-12-17",
     readingMinutes: 6,
     intro:
       "Ang tapat na sagot: depende ito sa laki ng bahay, sa finish at sa lote. Ibinibigay ng gabay na ito ang mga range na ginagamit sa pagpaplano ngayong 2026, ipinaliliwanag kung ano ang kakaiba sa Baguio, at may halimbawang computation para makapagtakda kayo ng makatotohanang budget bago makipag-usap sa contractor.",
@@ -202,6 +222,14 @@ export const filipinoGuides: Guide[] = [
       { href: "/fil/guides/building-permit-requirements-baguio-city", label: "Mga requirement sa building permit sa Baguio City" },
       { href: "/guides/architect-fees-philippines", label: "How much does an architect cost in the Philippines? (Ingles)" },
       { href: "/fil/portfolio", label: "Tingnan ang mga bahay na dinisenyo namin" },
+    ],
+    sources: [
+      {
+        title: "The 2010 Standards of Professional Practice (SPP) for architects",
+        publisher: "Professional Regulatory Board of Architecture",
+        url: "https://www.architectureboard.com.ph/wp-content/uploads/2019/09/1.4-2010-SPP-for-PH-Architects.pdf",
+        note: "Ang SPP Document 201 ay para sa pre-design services; ang SPP Document 202 ay para sa regular design services.",
+      },
     ],
   },
 ];

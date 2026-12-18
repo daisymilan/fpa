@@ -12,6 +12,7 @@ export interface GuideLabels {
   minRead: string;
   commonQuestions: string;
   readNext: string;
+  sources: string;
   ctaHeading: string;
   ctaText: string;
   ctaButton: string;
@@ -27,6 +28,7 @@ export const englishGuideLabels: GuideLabels = {
   minRead: "min read",
   commonQuestions: "Common Questions",
   readNext: "Read Next",
+  sources: "Sources",
   ctaHeading: "Planning Your Build?",
   ctaText: "Talk to a licensed architect about your lot, your budget and your timeline.",
   ctaButton: "Book a Consultation",
@@ -42,6 +44,7 @@ export const filipinoGuideLabels: GuideLabels = {
   minRead: "minutong basahin",
   commonQuestions: "Mga Karaniwang Tanong",
   readNext: "Basahin Din",
+  sources: "Mga Sanggunian",
   ctaHeading: "Nagpaplano Kayong Magpatayo?",
   ctaText: "Makipag-usap sa lisensyadong arkitekto tungkol sa inyong lote, badyet at timeline.",
   ctaButton: "Mag-book ng Konsultasyon",
@@ -85,6 +88,14 @@ export default function GuideArticle({ guide, path, inLanguage, labels, language
     image: `${baseUrl}/images/og/default.jpg`,
     author: { "@id": `${baseUrl}/#business` },
     publisher: { "@id": `${baseUrl}/#business` },
+    ...(guide.sources?.length && {
+      citation: guide.sources.map((source) => ({
+        "@type": "CreativeWork",
+        name: source.title,
+        url: source.url,
+        publisher: { "@type": "Organization", name: source.publisher },
+      })),
+    }),
   };
 
   const breadcrumbSchema = {
@@ -183,6 +194,30 @@ export default function GuideArticle({ guide, path, inLanguage, labels, language
               ))}
             </div>
           </section>
+
+          {guide.sources && guide.sources.length > 0 && (
+            <section aria-labelledby="guide-sources">
+              <h2 id="guide-sources" className="text-fg-dim text-xs font-semibold tracking-[0.25em] uppercase mb-4">
+                {labels.sources}
+              </h2>
+              <ol className="list-decimal pl-5 space-y-3 text-fg-muted text-sm leading-relaxed marker:text-fg-faint">
+                {guide.sources.map((source) => (
+                  <li key={source.url}>
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-fg hover:text-[#FF3B30] underline underline-offset-4 decoration-[var(--border-strong)] transition-colors"
+                    >
+                      {source.title}
+                    </a>
+                    <span className="text-fg-dim"> · {source.publisher}</span>
+                    {source.note && <span className="block text-fg-dim text-xs mt-1">{source.note}</span>}
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
 
           <section>
             <p className="text-fg-dim text-xs font-semibold tracking-[0.25em] uppercase mb-4">{labels.readNext}</p>

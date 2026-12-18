@@ -22,14 +22,15 @@ export interface LocationData {
 export const locations: LocationData[] = [
   {
     slug: "baguio-city-architect",
-    updated: "2026-10-22",
+    updated: "2026-12-17",
     city: "Baguio City",
     province: "Benguet",
     region: "Cordillera Administrative Region",
     isHeadquarters: true,
-    metaTitle: "Architect in Baguio City, Benguet | FPA Design Consultancy",
+    // The home page targets "architect in Baguio City"; this page covers what building in Baguio involves, so the two don't compete.
+    metaTitle: "House Design & Permits in Baguio City | FPA Design Consultancy",
     metaDescription:
-      "Licensed architect in Baguio City, Benguet — residential, commercial and interior design, renovation, and building permits across the Cordillera.",
+      "Designing or renovating in Baguio City? Steep lots, rain and fog, Benguet pines and CBAO building permits, handled by a Baguio-based licensed architect.",
     h1: "Architect in Baguio City",
     intro:
       "FPA Design Consultancy is headquartered in Baguio City, Benguet — the highland capital of the Cordillera Administrative Region. Led by Arch. Friendzel B. Pengi, UAP, the firm provides full architectural, interior, and project management services to homeowners, developers, and institutions throughout Baguio City and the wider Cordillera.",

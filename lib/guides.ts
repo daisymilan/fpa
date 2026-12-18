@@ -11,6 +11,15 @@ export interface GuideFAQ {
   answer: string;
 }
 
+/** An official text that backs a claim in the guide. Only list a source after checking that it says what the guide says. */
+export interface GuideSource {
+  title: string;
+  publisher: string;
+  url: string;
+  /** What the source supports, e.g. "Section 301: when a permit is needed". */
+  note?: string;
+}
+
 export interface Guide {
   slug: string;
   title: string;
@@ -25,6 +34,7 @@ export interface Guide {
   faqs: GuideFAQ[];
   relatedServiceSlugs: string[];
   relatedLinks: { href: string; label: string }[];
+  sources?: GuideSource[];
 }
 
 export const guides: Guide[] = [
@@ -37,7 +47,7 @@ export const guides: Guide[] = [
     excerpt:
       "The documents, plans and clearances you need before you can build in Baguio City, and how the process runs from locational clearance to occupancy permit.",
     published: "2026-10-21",
-    updated: "2026-10-21",
+    updated: "2026-12-17",
     readingMinutes: 7,
     intro:
       "Every new house, extension or major renovation in Baguio City needs a building permit before work starts. The National Building Code of the Philippines (PD 1096) requires it, and in Baguio the permit is issued by the City Buildings and Architecture Office (CBAO), which has its own office separate from City Hall. This guide lists what the application usually needs and how the process runs. Requirements change from time to time, so always check the current checklist with the CBAO before you file.",
@@ -126,6 +136,26 @@ export const guides: Guide[] = [
       { href: "/guides/building-on-sloping-lot-baguio", label: "Building on a sloping lot in Baguio" },
       { href: "/locations/baguio-city-architect", label: "Architect in Baguio City" },
     ],
+    sources: [
+      {
+        title: "Presidential Decree No. 1096: National Building Code of the Philippines",
+        publisher: "Official Gazette of the Republic of the Philippines",
+        url: "https://www.officialgazette.gov.ph/1977/02/19/presidential-decree-no-1096-s-1977/",
+        note: "Section 301: a permit is needed before building, altering or demolishing. Section 305: when a permit becomes void. Section 309: Certificate of Occupancy.",
+      },
+      {
+        title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
+        publisher: "Department of Public Works and Highways",
+        url: "https://www.dpwh.gov.ph/DPWH/files/nbc/IRR.pdf",
+        note: "Section 302: documents to submit, including proof of ownership (or a notarized lease or deed of sale) and plans signed and sealed by licensed professionals. Large PDF, about 110 MB.",
+      },
+      {
+        title: "Republic Act No. 9266: The Architecture Act of 2004",
+        publisher: "The LawPhil Project",
+        url: "https://www.lawphil.net/statutes/repacts/ra2004/ra_9266_2004.html",
+        note: "Sections 20 and 25: architectural documents must carry the seal and signature of a registered architect.",
+      },
+    ],
   },
   {
     slug: "house-construction-cost-baguio",
@@ -136,7 +166,7 @@ export const guides: Guide[] = [
     excerpt:
       "Price per square meter by finish level, what an architect costs, the extra costs people forget, and a worked example for a typical family home.",
     published: "2026-10-21",
-    updated: "2026-10-22",
+    updated: "2026-12-17",
     readingMinutes: 6,
     intro:
       "The honest answer is: it depends on the size of the house, the finish level and the lot. This guide gives you the ranges people use for planning in 2026, explains what makes Baguio different, and walks through an example so you can set a realistic budget before you talk to a contractor.",
@@ -231,6 +261,14 @@ export const guides: Guide[] = [
       { href: "/services/building-permit-documentation", label: "Help with building permit drawings and processing" },
       { href: "/portfolio", label: "See houses we have designed" },
     ],
+    sources: [
+      {
+        title: "The 2010 Standards of Professional Practice (SPP) for architects",
+        publisher: "Professional Regulatory Board of Architecture",
+        url: "https://www.architectureboard.com.ph/wp-content/uploads/2019/09/1.4-2010-SPP-for-PH-Architects.pdf",
+        note: "SPP Document 201 covers pre-design services; SPP Document 202 covers regular design services.",
+      },
+    ],
   },
   {
     slug: "ofw-guide-building-house-philippines",
@@ -241,7 +279,7 @@ export const guides: Guide[] = [
     excerpt:
       "From checking the lot title to the occupancy permit: how to plan, design and build your home in the Philippines while you work overseas.",
     published: "2026-10-21",
-    updated: "2026-10-21",
+    updated: "2026-12-17",
     readingMinutes: 8,
     intro:
       "Building a house back home is one of the biggest reasons many OFWs work abroad, and one of the easiest projects to lose money on from a distance. This guide walks through the steps in order, with the checks that protect your savings while you are away.",
@@ -332,6 +370,26 @@ export const guides: Guide[] = [
       { href: "/guides/house-construction-cost-baguio", label: "How much does it cost to build a house?" },
       { href: "/guides/typhoon-resistant-house-design-philippines", label: "Designing a typhoon-resistant house" },
     ],
+    sources: [
+      {
+        title: "Republic Act No. 9266: The Architecture Act of 2004",
+        publisher: "The LawPhil Project",
+        url: "https://www.lawphil.net/statutes/repacts/ra2004/ra_9266_2004.html",
+        note: "Sections 20 and 25: architectural documents must carry the seal and signature of a registered architect.",
+      },
+      {
+        title: "Presidential Decree No. 1096: National Building Code of the Philippines",
+        publisher: "Official Gazette of the Republic of the Philippines",
+        url: "https://www.officialgazette.gov.ph/1977/02/19/presidential-decree-no-1096-s-1977/",
+        note: "Section 301: a permit is needed before building. Section 309: Certificate of Occupancy before the building is used.",
+      },
+      {
+        title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
+        publisher: "Department of Public Works and Highways",
+        url: "https://www.dpwh.gov.ph/DPWH/files/nbc/IRR.pdf",
+        note: "Section 302: documents to submit, including the land title, tax declaration and real property tax receipt. Large PDF, about 110 MB.",
+      },
+    ],
   },
   {
     slug: "architect-fees-philippines",
@@ -342,7 +400,7 @@ export const guides: Guide[] = [
     excerpt:
       "How licensed architects in the Philippines charge, what that means per square meter, what the fee covers, and how to compare quotations fairly.",
     published: "2026-10-22",
-    updated: "2026-11-16",
+    updated: "2026-12-17",
     readingMinutes: 7,
     intro:
       "The architect's fee is one of the first questions clients ask, and one of the most confusing. This guide explains how licensed architects in the Philippines usually charge, what the fee covers, what it doesn't, and how to compare quotations so you aren't comparing different things.",
@@ -366,7 +424,7 @@ export const guides: Guide[] = [
       {
         heading: "Where the percentages come from",
         paragraphs: [
-          "Fees are guided by the Standards of Professional Practice (SPP) for architects. The current edition was approved by the Board of Architecture in 2010 under the Architecture Act (RA 9266), replacing the 1979 UAP documents. SPP Document 201 covers pre-design services, such as consultation, site analysis, feasibility studies and architectural programming. SPP Document 202 covers regular design services, including the recommended minimum fees. The recommended percentage depends on the kind of building: more complex buildings carry higher percentages, and homes, with their many details per square meter, sit toward the upper end. The final fee is agreed between you and your architect.",
+          "Fees are guided by the Standards of Professional Practice (SPP) for architects. The current edition was approved by the Board of Architecture in 2010 under the Architecture Act (RA 9266), replacing the 1979 UAP documents. SPP Document 201 covers pre-design services, such as consultation, site analysis, feasibility studies and architectural programming. SPP Document 202 covers regular design services. It sorts projects into groups by the kind of building (houses, small apartment buildings and townhouses are Group 4) and lists the ways an architect can charge, such as a percentage of the construction cost. The percentage for each group is set out in a separate document, the Architect's Guidelines. The final fee is agreed between you and your architect.",
         ],
       },
       {
@@ -436,6 +494,20 @@ export const guides: Guide[] = [
       { href: "/guides/building-permit-requirements-baguio-city", label: "Building permit requirements in Baguio City" },
       { href: "/services/construction-supervision", label: "What our on-site construction supervision covers" },
     ],
+    sources: [
+      {
+        title: "The 2010 Standards of Professional Practice (SPP) for architects",
+        publisher: "Professional Regulatory Board of Architecture",
+        url: "https://www.architectureboard.com.ph/wp-content/uploads/2019/09/1.4-2010-SPP-for-PH-Architects.pdf",
+        note: "Approved 27 July 2010. SPP Document 201: pre-design services. SPP Document 202: regular design services, project groups (houses are Group 4) and methods of compensation.",
+      },
+      {
+        title: "Republic Act No. 9266: The Architecture Act of 2004",
+        publisher: "The LawPhil Project",
+        url: "https://www.lawphil.net/statutes/repacts/ra2004/ra_9266_2004.html",
+        note: "Sections 20 and 25: architectural documents must carry the seal and signature of a registered architect.",
+      },
+    ],
   },
   {
     slug: "building-on-sloping-lot-baguio",
@@ -446,7 +518,7 @@ export const guides: Guide[] = [
     excerpt:
       "Geohazard maps, surveys, soil tests, retaining walls and drainage: what to check before you build on a hillside lot, and designs that make the slope work for you.",
     published: "2026-10-22",
-    updated: "2026-10-22",
+    updated: "2026-12-17",
     readingMinutes: 6,
     intro:
       "Many lots in Baguio and the rest of Benguet are on steep hillsides. A slope can give you views and a house with real character, but it adds cost and risk if it isn't handled properly. This guide covers what to check before you buy or build, and the design choices that make a sloping lot work.",
@@ -525,6 +597,14 @@ export const guides: Guide[] = [
       { href: "/guides/house-construction-cost-baguio", label: "How much does it cost to build a house in Baguio?" },
       { href: "/locations/baguio-city-architect", label: "Architect in Baguio City" },
     ],
+    sources: [
+      {
+        title: "Revised Implementing Rules and Regulations of PD 1096 (2005)",
+        publisher: "Department of Public Works and Highways",
+        url: "https://www.dpwh.gov.ph/DPWH/files/nbc/IRR.pdf",
+        note: "Section 302: soil exploration is required for buildings of three storeys and higher, and also for lower buildings in areas with geological or geotechnical hazards. Large PDF, about 110 MB.",
+      },
+    ],
   },
   {
     slug: "typhoon-resistant-house-design-philippines",
@@ -535,7 +615,7 @@ export const guides: Guide[] = [
     excerpt:
       "Roof shape, roof-to-wall connections, openings and floor levels: the design decisions that help a house come through typhoon season.",
     published: "2026-10-22",
-    updated: "2026-10-22",
+    updated: "2026-12-17",
     readingMinutes: 6,
     intro:
       "On average, about 20 tropical cyclones enter the Philippine Area of Responsibility every year, and most typhoon damage to houses starts at the roof. This guide covers the design decisions that help a house come through a typhoon, from the roof shape to the floor level. Use it to brief your architect and engineer. It isn't a substitute for an engineered design.",
@@ -618,6 +698,20 @@ export const guides: Guide[] = [
     relatedLinks: [
       { href: "/locations/la-union-architect", label: "Architect in La Union" },
       { href: "/guides/house-construction-cost-baguio", label: "How much does it cost to build a house?" },
+    ],
+    sources: [
+      {
+        title: "Tropical Cyclone Information",
+        publisher: "PAGASA (DOST)",
+        url: "https://www.pagasa.dost.gov.ph/climate/tropical-cyclone-information",
+        note: "About 20 tropical cyclones enter the Philippine Area of Responsibility each year.",
+      },
+      {
+        title: "Wind Performance Assessment of Postdisaster Housing in the Philippines (Natural Hazards Review, 2021)",
+        publisher: "University of Colorado Boulder",
+        url: "https://www.colorado.edu/lab/gpo/2021/06/17/wind-performance-assessment-postdisaster-housing-philippines",
+        note: "Of the post-Yolanda house designs studied, most were likely to lose roof panels first.",
+      },
     ],
   },
 ];

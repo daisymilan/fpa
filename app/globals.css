@@ -24,8 +24,9 @@
   --surface-2: #161616;
   --fg: #ffffff;
   --fg-muted: #a8a29e;
-  --fg-dim: #78716c;
-  --fg-faint: #57534e;
+  /* dim and faint pass WCAG AA contrast (4.5:1) for small text on every dark background. */
+  --fg-dim: #8d8883;
+  --fg-faint: #837e79;
   --border: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.18);
   --overlay: rgba(255, 255, 255, 0.07);
@@ -45,8 +46,9 @@
   --surface-2: #e2ddd6;
   --fg: #111111;
   --fg-muted: #57534e;
-  --fg-dim: #78716c;
-  --fg-faint: #a8a29e;
+  /* dim and faint pass WCAG AA contrast (4.5:1) for small text on the page and card backgrounds. */
+  --fg-dim: #68635e;
+  --fg-faint: #6d6964;
   --border: rgba(0, 0, 0, 0.08);
   --border-strong: rgba(0, 0, 0, 0.18);
   --overlay: rgba(0, 0, 0, 0.04);

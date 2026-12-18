@@ -88,7 +88,14 @@ export default function Hero() {
           >
             {tx.heading1}
             <br />
-            <span className="text-[#FF3B30]">{tx.heading2}</span>
+            <span className="text-[#FF3B30]">{tx.heading2}</span>{" "}
+            {/* Says what and where in the H1, so search engines don't have to rely on the tagline alone. */}
+            <span
+              className="block mt-4 text-white/70 text-xs md:text-sm tracking-[0.25em] uppercase"
+              style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", fontWeight: 500, lineHeight: 1.5 }}
+            >
+              {tx.kicker}
+            </span>
           </h1>
 
           <p className="text-white/80 text-base md:text-lg leading-relaxed mb-10 max-w-lg">

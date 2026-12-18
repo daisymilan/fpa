@@ -18,7 +18,7 @@ export interface ServicePageItem { title: string; description: string; deliverab
 
 export interface Translations {
   nav: { home: string; about: string; services: string; portfolio: string; contact: string; quote: string };
-  hero: { heading1: string; heading2: string; sub: string; cta1: string; cta2: string; labels: [string, string, string] };
+  hero: { heading1: string; heading2: string; kicker: string; sub: string; cta1: string; cta2: string; labels: [string, string, string] };
   about: { tag: string; heading1: string; heading2: string; p1: string; p2: string; cta: string; statLabels: [string, string, string, string] };
   services: { tag: string; heading1: string; heading2: string; cta: string; items: ServiceItem[] };
   process: { tag: string; heading: string; desc: string; steps: ProcessStep[] };
@@ -72,6 +72,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: 'Designing Spaces.',
       heading2: 'Building Futures.',
+      kicker: 'Architect in Baguio City, Benguet',
       sub: 'A licensed architectural firm in Baguio City. We design houses, commercial buildings and interiors, prepare building permit plans and supervise construction across Northern Luzon, and work remotely with OFWs abroad.',
       cta1: 'View Our Work',
       cta2: 'Get a Consultation',
@@ -352,6 +353,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: 'Nagdisenyo ng Espasyo.',
       heading2: 'Nagtatayo ng Kinabukasan.',
+      kicker: 'Arkitekto sa Baguio City, Benguet',
       sub: 'Isang lisensyadong architectural firm sa Baguio City. Nagdidisenyo kami ng mga bahay, gusaling pangkomersyo at interior, naghahanda ng mga plano para sa building permit at nagsusuperbisa ng konstruksiyon sa buong Northern Luzon, at nakikipagtulungan nang remote sa mga OFW sa ibang bansa.',
       cta1: 'Tingnan ang Aming Gawa',
       cta2: 'Kumuha ng Konsultasyon',
@@ -632,6 +634,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: '设计空间。',
       heading2: '建造未来。',
+      kicker: '本格特省碧瑶市建筑师',
       sub: '碧瑶市持证建筑设计事务所。我们在北吕宋各地设计住宅、商业建筑和室内空间，准备建筑许可图纸并监理施工，也为海外菲律宾劳工（OFW）提供远程设计服务。',
       cta1: '查看作品集',
       cta2: '预约咨询',
@@ -900,6 +903,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: '空間をデザインする。',
       heading2: '未来を築く。',
+      kicker: 'ベンゲット州バギオ市の建築家',
       sub: 'バギオ市にある、有資格建築家の設計事務所です。北ルソン全域で住宅・商業建築・インテリアの設計、建築許可図面の作成、施工監理を行い、海外で働くフィリピン人（OFW）の方にもリモートで対応しています。',
       cta1: '実績を見る',
       cta2: '相談を予約する',
@@ -1168,6 +1172,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: '공간을 디자인하다.',
       heading2: '미래를 짓다.',
+      kicker: '벵게트주 바기오시 건축가',
       sub: '바기오시의 공인 건축사 사무소입니다. 북부 루손 전역에서 주택, 상업 건물, 인테리어를 설계하고 건축 허가 도면 작성과 시공 감리를 하며, 해외 필리핀 근로자(OFW) 고객과는 원격으로 함께합니다.',
       cta1: '포트폴리오 보기',
       cta2: '상담 예약하기',
@@ -1436,6 +1441,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: 'نصمم الفضاء.',
       heading2: 'نبني المستقبل.',
+      kicker: 'مهندس معماري في مدينة باجيو، بنغيت',
       sub: 'مكتب هندسة معمارية مرخّص في مدينة باجيو. نصمم المنازل والمباني التجارية والتصاميم الداخلية، ونُعدّ مخططات رخص البناء ونشرف على التنفيذ في أنحاء شمال لوزون، ونعمل عن بُعد مع العمال الفلبينيين في الخارج.',
       cta1: 'استعرض أعمالنا',
       cta2: 'احصل على استشارة',
@@ -1704,6 +1710,7 @@ export const t: Record<Language, Translations> = {
     hero: {
       heading1: 'Diseñando Espacios.',
       heading2: 'Construyendo Futuros.',
+      kicker: 'Arquitecto en Baguio City, Benguet',
       sub: 'Estudio de arquitectura con licencia en Baguio City. Diseñamos casas, edificios comerciales e interiores, preparamos los planos para el permiso de construcción y supervisamos obras en todo el norte de Luzón, y trabajamos en remoto con filipinos que viven en el extranjero.',
       cta1: 'Ver Nuestro Trabajo',
       cta2: 'Obtener una Consulta',
