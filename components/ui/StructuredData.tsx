@@ -216,7 +216,7 @@ export default function StructuredData() {
         memberOf: {
           "@type": "Organization",
           name: "United Architects of the Philippines (UAP)",
-          addressCountry: "PH",
+          address: { "@type": "PostalAddress", addressCountry: "PH" },
         },
         image: `${baseUrl}/images/about/architect.jpg`,
         knowsLanguage: ["English", "Filipino", "Ilocano"],
@@ -228,7 +228,7 @@ export default function StructuredData() {
             recognizedBy: {
               "@type": "Organization",
               name: "Professional Regulation Commission (PRC)",
-              addressCountry: "PH",
+              address: { "@type": "PostalAddress", addressCountry: "PH" },
             },
           },
           {
@@ -238,7 +238,7 @@ export default function StructuredData() {
             recognizedBy: {
               "@type": "Organization",
               name: "Department of Labor and Employment (DOLE)",
-              addressCountry: "PH",
+              address: { "@type": "PostalAddress", addressCountry: "PH" },
             },
           },
         ],

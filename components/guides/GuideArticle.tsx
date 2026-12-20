@@ -81,8 +81,9 @@ export default function GuideArticle({ guide, path, inLanguage, labels, language
     "@id": `${url}#article`,
     headline: guide.title,
     description: guide.metaDescription,
-    datePublished: guide.published,
-    dateModified: guide.updated,
+    // Dates carry a time and Philippine time zone so Google reads them as full date-times.
+    datePublished: `${guide.published}T00:00:00+08:00`,
+    dateModified: `${guide.updated}T00:00:00+08:00`,
     inLanguage,
     mainEntityOfPage: url,
     image: `${baseUrl}/images/og/default.jpg`,
@@ -245,7 +246,10 @@ export default function GuideArticle({ guide, path, inLanguage, labels, language
             <h2 className="display-heading text-fg mb-10" style={{ fontSize: "clamp(1.75rem, 3vw, 2.5rem)" }}>
               Related Services
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-[1px]" style={{ background: "var(--gap-color)" }}>
+            <div
+              className={`grid grid-cols-1 ${relatedServices.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"} gap-[1px]`}
+              style={{ background: "var(--gap-color)" }}
+            >
               {relatedServices.map((s) => (
                 <Link
                   key={s.slug}

@@ -132,7 +132,7 @@ export default async function ServicePage({ params }: Props) {
             <div className="w-8 h-px bg-[#FF3B30]" />
             <span className="text-[#FF3B30] text-xs font-semibold tracking-[0.3em] uppercase">What We Offer</span>
           </div>
-          <h1 className="display-heading text-fg" style={{ fontSize: "clamp(2.5rem, 7vw, 5.5rem)" }}>
+          <h1 className="display-heading text-fg" style={{ fontSize: "clamp(2rem, 7vw, 5.5rem)" }}>
             {service.title}
           </h1>
           <p className="text-fg-muted mt-6 max-w-xl text-sm leading-relaxed">{service.description}</p>
