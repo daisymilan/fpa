@@ -9,6 +9,8 @@ export interface Project {
   relatedServiceSlugs: string[];
   description: string;
   concept: string;
+  /** Extra titled paragraphs shown after the design concept. */
+  sections?: { heading: string; body: string }[];
   keyFeatures: string[];
   coverImage: string;
   images: string[];

@@ -22,7 +22,7 @@ export interface LocationData {
 export const locations: LocationData[] = [
   {
     slug: "baguio-city-architect",
-    updated: "2026-12-17",
+    updated: "2026-12-25",
     city: "Baguio City",
     province: "Benguet",
     region: "Cordillera Administrative Region",
@@ -60,7 +60,7 @@ export const locations: LocationData[] = [
       },
     ],
     guideSlugs: ["building-permit-requirements-baguio-city", "building-on-sloping-lot-baguio", "house-construction-cost-baguio"],
-    projectSlugs: ["home-office-renovation-baguio"],
+    projectSlugs: ["two-storey-residential-house-baguio-city", "home-office-renovation-baguio"],
     featuredServiceSlugs: [
       "architectural-design",
       "interior-design",

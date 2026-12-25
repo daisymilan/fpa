@@ -112,6 +112,12 @@ export default async function ProjectPage({ params }: Props) {
               <p className="text-fg-muted leading-relaxed mb-8 text-base">{project.description}</p>
               <h2 className="display-heading text-fg mb-4" style={{ fontSize: "1.5rem" }}>Design Concept</h2>
               <p className="text-fg-muted leading-relaxed text-sm">{project.concept}</p>
+              {project.sections?.map((section) => (
+                <div key={section.heading} className="mt-8">
+                  <h3 className="display-heading text-fg mb-3" style={{ fontSize: "1.15rem" }}>{section.heading}</h3>
+                  <p className="text-fg-muted leading-relaxed text-sm">{section.body}</p>
+                </div>
+              ))}
               {(areaLink || projectGuides.length > 0) && (
                 <div className="mt-10 pt-8" style={{ borderTop: "1px solid var(--border)" }}>
                   <p className="text-fg-dim text-xs font-semibold tracking-[0.25em] uppercase mb-4">Related Reading</p>
@@ -226,7 +232,9 @@ export default async function ProjectPage({ params }: Props) {
             <h2 className="display-heading text-fg mb-8" style={{ fontSize: "clamp(1.5rem, 2.5vw, 2rem)" }}>
               Related Architectural Services
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[1px]" style={{ background: "var(--gap-color)" }}>
+            <div
+              className={`grid grid-cols-1 ${relatedServices.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"} ${relatedServices.length > 3 ? "lg:grid-cols-4" : ""} gap-[1px]`}
+              style={{ background: "var(--gap-color)" }}>
               {relatedServices.map((service) => service && (
                 <Link
                   key={service.slug}

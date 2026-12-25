@@ -54,6 +54,71 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "two-storey-residential-house-baguio-city",
+    name: "Two-Storey Residential House",
+    type: "Residential",
+    location: "Baguio City, Benguet",
+    lastModified: "2026-12-25",
+    seoTitle:
+      "Two-Storey House on a Slope, Baguio | FPA Design Consultancy",
+    metaDescription:
+      "Design and build of a two-storey house on a sloping Baguio City lot: stepped retaining walls, split-level access and pine trees kept on site. 3D renders.",
+    relatedServiceSlugs: ["architectural-design", "construction-project-management", "3d-visualization-rendering"],
+    description:
+      "Designing on a sloping site in Baguio City requires far more than placing a floor plan onto uneven ground. Highland terrain introduces critical technical realities—soil pressure, slope stability, heavy mountain rainfall and drainage, utility routing, and multi-level access. When handled separately, these demands can compromise aesthetics or complicate construction. When architects and engineers collaborate from the very first concept sketch, those same site constraints become the foundation of exceptional design.",
+    concept:
+      "Working with the slope: where architectural vision and engineering precision meet. FPA Design Consultancy’s scope for this residence is design and build. The images on this page are 3D renders of the design.",
+    sections: [
+      {
+        heading: "Engineered Stability, Architectural Form",
+        body: "Instead of fighting the natural grade, our architects worked closely with civil and structural engineers to map the hillside and step the residence smoothly along the terrain. Reinforced concrete and natural stone retaining walls provide long-term structural security and dependable slope drainage, while architectural detailing turns them into clean stepped perimeter walls, landscaped setbacks, and integrated exterior staircases that anchor the house gracefully to its corner streets.",
+      },
+      {
+        heading: "Effortless Split-Level Functionality",
+        body: "Grade transitions were carefully coordinated to organize daily movement naturally. The upper street elevation opens directly into a level, grid-scored concrete driveway and covered two-car garage accented by a sleek steel pergola, while the lower corner grade accommodates secondary gated access, terraced pathways, and a neatly integrated elevated water-storage and utility platform—eliminating awkward ramps and maximizing usable space.",
+      },
+      {
+        heading: "Structural Precision Behind Open, Light-Filled Spaces",
+        body: "The residence’s cantilevered balconies, warm vertical wood-slat facade, and panoramic mountain-facing terrace rely on tight coordination between architectural massing and structural framing. Inside, that same partnership makes possible a dramatic double-height foyer with tall vertical windows and an open-plan living, dining, and stainless-steel kitchen brightened by overhead skylights—delivering generous, airy volumes without sacrificing structural integrity or clean MEP integration.",
+      },
+      {
+        heading: "Respecting Baguio’s Natural Landscape",
+        body: "Through early site-layout and footing coordination, the design keeps mature pine trees directly within the property’s footprint—weaving Baguio’s natural character right through the terraced yard and framing the home against its misty hillside views.",
+      },
+      {
+        heading: "Built Together, Built to Last",
+        body: "At FPA Design Consultancy, we believe the best homes are created when creativity and technical rigor speak the same language. By uniting architectural design with civil, structural, and MEP engineering from initial site planning through execution, we transform complex sloping lots into safe, functional, and enduring homes.",
+      },
+    ],
+    keyFeatures: [
+      "Stepped perimeter walls that follow the natural slope",
+      "Reinforced concrete and natural stone retaining walls",
+      "Level driveway and covered two-car garage on the upper street",
+      "Secondary gated access and terraced pathways on the lower street",
+      "Cantilevered balconies and a mountain-facing terrace",
+      "Vertical wood-slat facade",
+      "Double-height foyer with tall vertical windows",
+      "Open-plan living, dining and stainless-steel kitchen with skylights",
+      "Mature pine trees kept on the lot",
+    ],
+    coverImage: "/images/portfolio/project-8/cover.jpg",
+    images: [
+      "/images/portfolio/project-8/cover.jpg",
+      "/images/portfolio/project-8/garage-driveway.jpg",
+      "/images/portfolio/project-8/lower-gate-terraces.jpg",
+      "/images/portfolio/project-8/living-dining-kitchen.jpg",
+      "/images/portfolio/project-8/double-height-foyer.jpg",
+    ],
+    imageAlts: [
+      "3D render of a two-storey house on a sloping corner lot with stepped walls, wood-slat facade and a mature pine tree — Baguio City residential design by FPA Design Consultancy",
+      "3D render of the upper street side with concrete driveway, two-car garage, steel pergola and glass-railed balcony — Two-Storey Residential House, Baguio City",
+      "3D render of the lower street side with gated access, terraced walls, exterior stairs and pine trees — Two-Storey Residential House, Baguio City",
+      "3D render of the open-plan living, dining and stainless-steel kitchen with skylights — Two-Storey Residential House, Baguio City",
+      "3D render of the double-height foyer with ring chandelier and tall vertical windows — Two-Storey Residential House, Baguio City",
+    ],
+    featured: true,
+  },
+  {
     slug: "2-storey-house-interior-renovation-australia",
     name: "2 Storey House Interior Renovation",
     type: "Interior Design",
